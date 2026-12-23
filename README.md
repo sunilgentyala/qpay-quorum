@@ -7,6 +7,7 @@
 [![Tests](https://github.com/sunilgentyala/qpay-quorum/actions/workflows/ci.yml/badge.svg)](https://github.com/sunilgentyala/qpay-quorum/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)
 ![Version 0.3.1](https://img.shields.io/badge/version-0.3.1-informational)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Data: synthetic](https://img.shields.io/badge/data-synthetic-orange)
 
 [Results](#results) · [Quick start](#quick-start) · [Reproduce](docs/REPRODUCIBILITY.md) · [Mathematics](docs/MATH_AND_VALIDATION.md) · [Cite](CITATION.cff)
@@ -98,4 +99,4 @@ This is a research prototype, not a banking application, protocol or certified s
 
 **Sunil Gentyala**, HCL America Inc. (HCLTech), Dallas, TX, USA. Affiliation does not imply employer endorsement. To cite this software, use [CITATION.cff](CITATION.cff).
 
-No licence has been chosen yet, so all rights are reserved.
+Released under the [MIT License](LICENSE).
