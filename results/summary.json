@@ -1,0 +1,272 @@
+[
+  {
+    "budget_fraction": 0.35,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 43.74083913866719,
+    "mean_cost": 0.0,
+    "mean_reduction_pct": 0.0,
+    "method": "no_migration",
+    "n": 40,
+    "paired_delta_ci95": [
+      39.76780135416575,
+      47.635532317752066
+    ],
+    "reduction_ci95": [
+      0.0,
+      0.0
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.35,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 5.854711914637276,
+    "mean_cost": 12.025,
+    "mean_reduction_pct": 37.88612722402992,
+    "method": "static_exact",
+    "n": 40,
+    "paired_delta_ci95": [
+      3.53089828987611,
+      8.553072468161456
+    ],
+    "reduction_ci95": [
+      32.78274149918088,
+      42.79190787236808
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.35,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 1.7998077250625386,
+    "mean_cost": 12.325,
+    "mean_reduction_pct": 41.94103141360465,
+    "method": "joint_greedy",
+    "n": 40,
+    "paired_delta_ci95": [
+      0.7677922173335502,
+      3.055737783599172
+    ],
+    "reduction_ci95": [
+      37.68083738722412,
+      46.234204473318165
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.35,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 0.0,
+    "mean_cost": 12.525,
+    "mean_reduction_pct": 43.74083913866719,
+    "method": "joint_exact",
+    "n": 40,
+    "paired_delta_ci95": [
+      0.0,
+      0.0
+    ],
+    "reduction_ci95": [
+      39.76780135416575,
+      47.635532317752066
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.35,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": -5.647647294045959,
+    "mean_cost": 13.2,
+    "mean_reduction_pct": 49.38848643271315,
+    "method": "oracle_no_gate",
+    "n": 40,
+    "paired_delta_ci95": [
+      -8.632602314316498,
+      -2.88877311835075
+    ],
+    "reduction_ci95": [
+      45.85476389656088,
+      52.97778390637145
+    ],
+    "unverified_upgrades": 15
+  },
+  {
+    "budget_fraction": 0.55,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 55.57468365950062,
+    "mean_cost": 0.0,
+    "mean_reduction_pct": 0.0,
+    "method": "no_migration",
+    "n": 40,
+    "paired_delta_ci95": [
+      50.969623930217544,
+      60.06443503502406
+    ],
+    "reduction_ci95": [
+      0.0,
+      0.0
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.55,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 7.365690471285587,
+    "mean_cost": 15.7,
+    "mean_reduction_pct": 48.20899318821505,
+    "method": "static_exact",
+    "n": 40,
+    "paired_delta_ci95": [
+      4.531431025549685,
+      10.438043485305881
+    ],
+    "reduction_ci95": [
+      42.81931248101858,
+      53.66938308487667
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.55,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 0.09064976842955268,
+    "mean_cost": 16.225,
+    "mean_reduction_pct": 55.48403389107108,
+    "method": "joint_greedy",
+    "n": 40,
+    "paired_delta_ci95": [
+      0.0,
+      0.271949305288658
+    ],
+    "reduction_ci95": [
+      50.84625154002402,
+      60.02941290253102
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.55,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 0.0,
+    "mean_cost": 16.45,
+    "mean_reduction_pct": 55.57468365950062,
+    "method": "joint_exact",
+    "n": 40,
+    "paired_delta_ci95": [
+      0.0,
+      0.0
+    ],
+    "reduction_ci95": [
+      50.969623930217544,
+      60.06443503502406
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.55,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": -11.155353110136582,
+    "mean_cost": 18.4,
+    "mean_reduction_pct": 66.73003676963722,
+    "method": "oracle_no_gate",
+    "n": 40,
+    "paired_delta_ci95": [
+      -15.658833195514534,
+      -6.86410009839923
+    ],
+    "reduction_ci95": [
+      64.30400909658839,
+      69.09130124004632
+    ],
+    "unverified_upgrades": 23
+  },
+  {
+    "budget_fraction": 0.75,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 56.1779437959605,
+    "mean_cost": 0.0,
+    "mean_reduction_pct": 0.0,
+    "method": "no_migration",
+    "n": 40,
+    "paired_delta_ci95": [
+      51.455876535199124,
+      60.77436980177657
+    ],
+    "reduction_ci95": [
+      0.0,
+      0.0
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.75,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 7.447932918656386,
+    "mean_cost": 15.85,
+    "mean_reduction_pct": 48.730010877304125,
+    "method": "static_exact",
+    "n": 40,
+    "paired_delta_ci95": [
+      4.519868649058155,
+      10.638866107107775
+    ],
+    "reduction_ci95": [
+      43.20208125498713,
+      54.23315362704911
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.75,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 0.18314984218854705,
+    "mean_cost": 16.475,
+    "mean_reduction_pct": 55.99479395377195,
+    "method": "joint_greedy",
+    "n": 40,
+    "paired_delta_ci95": [
+      0.0,
+      0.4587997581360884
+    ],
+    "reduction_ci95": [
+      51.248441751438286,
+      60.61745565323266
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.75,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": 0.0,
+    "mean_cost": 16.85,
+    "mean_reduction_pct": 56.1779437959605,
+    "method": "joint_exact",
+    "n": 40,
+    "paired_delta_ci95": [
+      0.0,
+      0.0
+    ],
+    "reduction_ci95": [
+      51.455876535199124,
+      60.77436980177657
+    ],
+    "unverified_upgrades": 0
+  },
+  {
+    "budget_fraction": 0.75,
+    "feasible_headroom": 40,
+    "joint_minus_method_pp": -11.246002878566134,
+    "mean_cost": 19.025,
+    "mean_reduction_pct": 67.42394667452665,
+    "method": "oracle_no_gate",
+    "n": 40,
+    "paired_delta_ci95": [
+      -15.813841677480733,
+      -6.893899057483573
+    ],
+    "reduction_ci95": [
+      64.97743799754907,
+      69.88133353755144
+    ],
+    "unverified_upgrades": 23
+  }
+]

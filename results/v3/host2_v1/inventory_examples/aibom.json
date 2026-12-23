@@ -1,0 +1,50 @@
+{
+  "agents": [
+    {
+      "code_sha256": "595191820fdb5d1e2390e1ea84e21acc3c3d09a20d8a077f6c062b4560129b34",
+      "file": "bom.py",
+      "id": "inventory",
+      "permission": "offline read-only; propose or attest"
+    },
+    {
+      "code_sha256": "55a8856517c732c59ffd1def32448791d1beb6778f300e4a197e599ffb1561c7",
+      "file": "evidence.py",
+      "id": "verification",
+      "permission": "offline read-only; propose or attest"
+    },
+    {
+      "code_sha256": "4b0972df82ec24ae57f5b1d050f270c759d15aa813891981544d872201cd6435",
+      "file": "model.py",
+      "id": "planning",
+      "permission": "offline read-only; propose or attest"
+    },
+    {
+      "code_sha256": "5aa20dea57fcc8a1ae6a4b7ef7bb690e171b982ef9c85e912c1f3af1a74a327f",
+      "file": "experiment.py",
+      "id": "evaluation",
+      "permission": "offline read-only; propose or attest"
+    }
+  ],
+  "dependencies": [
+    {
+      "agent": "inventory",
+      "assets": [
+        "fraud-agent-link",
+        "fraud-agent-attestation",
+        "audit-attestation"
+      ]
+    },
+    {
+      "agent": "verification",
+      "assets": [
+        "fraud-agent-attestation",
+        "audit-attestation"
+      ]
+    }
+  ],
+  "external_tools": [],
+  "implementation": "deterministic bounded agents",
+  "model": null,
+  "schema": "qpay-aibom-v1",
+  "training_data": null
+}

@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+!.github/
+!results/*.log
+!results/v2/*.log
+smoke-v2*/
+local-v2*/
+smoke-results/
+smoke-assets/
+replay-results/
+replay-assets/
+local-results/
+local-assets/
+
+# unpublished manuscript stays local
+paper/

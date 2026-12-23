@@ -1,0 +1,21 @@
+test_all_adversarial_cases (test_research.IntegrationTests.test_all_adversarial_cases) ... ok
+test_benchmark_smoke (test_research.IntegrationTests.test_benchmark_smoke) ... ok
+test_bom_crosslink (test_research.IntegrationTests.test_bom_crosslink) ... ok
+test_evidence_gate (test_research.IntegrationTests.test_evidence_gate) ... ok
+test_mldsa_tamper (test_research.IntegrationTests.test_mldsa_tamper) ... ok
+test_mlkem_roundtrip_tamper (test_research.IntegrationTests.test_mlkem_roundtrip_tamper) ... ok
+test_bootstrap_constant (test_research.MathTests.test_bootstrap_constant) ... ok
+test_cdf (test_research.MathTests.test_cdf) ... ok
+test_closed_form (test_research.MathTests.test_closed_form) ... ok
+test_cost_and_constraints (test_research.MathTests.test_cost_and_constraints) ... ok
+test_greedy_bundle_trap (test_research.MathTests.test_greedy_bundle_trap) ... ok
+test_independent_scalar_oracle (test_research.MathTests.test_independent_scalar_oracle) ... ok
+test_masks_bijection (test_research.MathTests.test_masks_bijection) ... ok
+test_milp_equivalence (test_research.MathTests.test_milp_equivalence) ... ok
+test_monotone_risk (test_research.MathTests.test_monotone_risk) ... ok
+test_worst_case_is_shortest_mean (test_research.MathTests.test_worst_case_is_shortest_mean) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.484s
+
+OK

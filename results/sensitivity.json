@@ -1,0 +1,2042 @@
+[
+  {
+    "cost": 21,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.936278346169694,
+      10.731925261309687,
+      5.746448274384033
+    ],
+    "risk_reduction_pct": 61.004752326118044,
+    "scale": 0.5,
+    "seed": 0,
+    "upgrades": 5,
+    "worst_residual": 17.936278346169694
+  },
+  {
+    "cost": 21,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.936278346169694,
+      10.731925261309687,
+      5.746448274384033
+    ],
+    "risk_reduction_pct": 61.004752326118044,
+    "scale": 1.0,
+    "seed": 0,
+    "upgrades": 5,
+    "worst_residual": 17.936278346169694
+  },
+  {
+    "cost": 21,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.936278346169694,
+      10.731925261309687,
+      5.746448274384033
+    ],
+    "risk_reduction_pct": 61.004752326118044,
+    "scale": 2.0,
+    "seed": 0,
+    "upgrades": 5,
+    "worst_residual": 17.936278346169694
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      12.717881908828348,
+      7.604057032228476,
+      4.070241254033041
+    ],
+    "risk_reduction_pct": 67.45537901342817,
+    "scale": 0.5,
+    "seed": 1,
+    "upgrades": 6,
+    "worst_residual": 12.717881908828348
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      12.717881908828348,
+      7.604057032228476,
+      4.070241254033041
+    ],
+    "risk_reduction_pct": 67.45537901342817,
+    "scale": 1.0,
+    "seed": 1,
+    "upgrades": 6,
+    "worst_residual": 12.717881908828348
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      12.717881908828348,
+      7.604057032228476,
+      4.070241254033041
+    ],
+    "risk_reduction_pct": 67.45537901342817,
+    "scale": 2.0,
+    "seed": 1,
+    "upgrades": 6,
+    "worst_residual": 12.717881908828348
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      25.795845852946965,
+      16.34758423823958,
+      9.168280634942434
+    ],
+    "risk_reduction_pct": 46.766867906910846,
+    "scale": 0.5,
+    "seed": 2,
+    "upgrades": 4,
+    "worst_residual": 25.795845852946965
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      25.795845852946965,
+      16.34758423823958,
+      9.168280634942434
+    ],
+    "risk_reduction_pct": 46.766867906910846,
+    "scale": 1.0,
+    "seed": 2,
+    "upgrades": 4,
+    "worst_residual": 25.795845852946965
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 743,
+    "max_path_extra_bytes": 9755.48,
+    "max_path_extra_us": 16273.78285,
+    "risk_by_scenario": [
+      24.221968491797497,
+      15.411297591698174,
+      8.668973911114223
+    ],
+    "risk_reduction_pct": 50.01477153999992,
+    "scale": 2.0,
+    "seed": 2,
+    "upgrades": 7,
+    "worst_residual": 24.221968491797497
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 593,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      18.04693882035632,
+      10.803113574968581,
+      5.813581299043896
+    ],
+    "risk_reduction_pct": 49.76409653065353,
+    "scale": 0.5,
+    "seed": 3,
+    "upgrades": 4,
+    "worst_residual": 18.04693882035632
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 593,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      18.04693882035632,
+      10.803113574968581,
+      5.813581299043896
+    ],
+    "risk_reduction_pct": 49.76409653065353,
+    "scale": 1.0,
+    "seed": 3,
+    "upgrades": 4,
+    "worst_residual": 18.04693882035632
+  },
+  {
+    "cost": 21,
+    "headroom_ok": true,
+    "mask": 1649,
+    "max_path_extra_bytes": 6510.48,
+    "max_path_extra_us": 10849.734699999999,
+    "risk_by_scenario": [
+      14.95014978335599,
+      9.055540041569845,
+      4.910679089486544
+    ],
+    "risk_reduction_pct": 58.38439478047092,
+    "scale": 2.0,
+    "seed": 3,
+    "upgrades": 6,
+    "worst_residual": 14.95014978335599
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.970701807192725,
+      8.70805695254991,
+      4.5841085152378405
+    ],
+    "risk_reduction_pct": 61.977197984072035,
+    "scale": 0.5,
+    "seed": 4,
+    "upgrades": 5,
+    "worst_residual": 14.970701807192725
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.970701807192725,
+      8.70805695254991,
+      4.5841085152378405
+    ],
+    "risk_reduction_pct": 61.977197984072035,
+    "scale": 1.0,
+    "seed": 4,
+    "upgrades": 5,
+    "worst_residual": 14.970701807192725
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.970701807192725,
+      8.70805695254991,
+      4.5841085152378405
+    ],
+    "risk_reduction_pct": 61.977197984072035,
+    "scale": 2.0,
+    "seed": 4,
+    "upgrades": 5,
+    "worst_residual": 14.970701807192725
+  },
+  {
+    "cost": 9,
+    "headroom_ok": true,
+    "mask": 577,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      25.845415849256064,
+      16.611395164755976,
+      9.419402795084844
+    ],
+    "risk_reduction_pct": 35.39781055216363,
+    "scale": 0.5,
+    "seed": 5,
+    "upgrades": 3,
+    "worst_residual": 25.845415849256064
+  },
+  {
+    "cost": 9,
+    "headroom_ok": true,
+    "mask": 577,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      25.845415849256064,
+      16.611395164755976,
+      9.419402795084844
+    ],
+    "risk_reduction_pct": 35.39781055216363,
+    "scale": 1.0,
+    "seed": 5,
+    "upgrades": 3,
+    "worst_residual": 25.845415849256064
+  },
+  {
+    "cost": 9,
+    "headroom_ok": true,
+    "mask": 577,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      25.845415849256064,
+      16.611395164755976,
+      9.419402795084844
+    ],
+    "risk_reduction_pct": 35.39781055216363,
+    "scale": 2.0,
+    "seed": 5,
+    "upgrades": 3,
+    "worst_residual": 25.845415849256064
+  },
+  {
+    "cost": 11,
+    "headroom_ok": true,
+    "mask": 533,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      20.232513005945865,
+      12.630707495440065,
+      6.995885301912519
+    ],
+    "risk_reduction_pct": 51.461650791842125,
+    "scale": 0.5,
+    "seed": 6,
+    "upgrades": 4,
+    "worst_residual": 20.232513005945865
+  },
+  {
+    "cost": 11,
+    "headroom_ok": true,
+    "mask": 533,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      20.232513005945865,
+      12.630707495440065,
+      6.995885301912519
+    ],
+    "risk_reduction_pct": 51.461650791842125,
+    "scale": 1.0,
+    "seed": 6,
+    "upgrades": 4,
+    "worst_residual": 20.232513005945865
+  },
+  {
+    "cost": 11,
+    "headroom_ok": true,
+    "mask": 533,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      20.232513005945865,
+      12.630707495440065,
+      6.995885301912519
+    ],
+    "risk_reduction_pct": 51.461650791842125,
+    "scale": 2.0,
+    "seed": 6,
+    "upgrades": 4,
+    "worst_residual": 20.232513005945865
+  },
+  {
+    "cost": 21,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      8.74029213558001,
+      5.09391726878631,
+      2.684432198737473
+    ],
+    "risk_reduction_pct": 79.5320491779703,
+    "scale": 0.5,
+    "seed": 7,
+    "upgrades": 5,
+    "worst_residual": 8.74029213558001
+  },
+  {
+    "cost": 21,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      8.74029213558001,
+      5.09391726878631,
+      2.684432198737473
+    ],
+    "risk_reduction_pct": 79.5320491779703,
+    "scale": 1.0,
+    "seed": 7,
+    "upgrades": 5,
+    "worst_residual": 8.74029213558001
+  },
+  {
+    "cost": 21,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      8.74029213558001,
+      5.09391726878631,
+      2.684432198737473
+    ],
+    "risk_reduction_pct": 79.5320491779703,
+    "scale": 2.0,
+    "seed": 7,
+    "upgrades": 5,
+    "worst_residual": 8.74029213558001
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.11315718918041,
+      5.803306446722305,
+      3.0297094993850537
+    ],
+    "risk_reduction_pct": 69.82873608205264,
+    "scale": 0.5,
+    "seed": 8,
+    "upgrades": 5,
+    "worst_residual": 10.11315718918041
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.11315718918041,
+      5.803306446722305,
+      3.0297094993850537
+    ],
+    "risk_reduction_pct": 69.82873608205264,
+    "scale": 1.0,
+    "seed": 8,
+    "upgrades": 5,
+    "worst_residual": 10.11315718918041
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.11315718918041,
+      5.803306446722305,
+      3.0297094993850537
+    ],
+    "risk_reduction_pct": 69.82873608205264,
+    "scale": 2.0,
+    "seed": 8,
+    "upgrades": 5,
+    "worst_residual": 10.11315718918041
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      12.414881897465408,
+      7.320620823250389,
+      3.8860386081756717
+    ],
+    "risk_reduction_pct": 70.74169805621746,
+    "scale": 0.5,
+    "seed": 9,
+    "upgrades": 5,
+    "worst_residual": 12.414881897465408
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      12.414881897465408,
+      7.320620823250389,
+      3.8860386081756717
+    ],
+    "risk_reduction_pct": 70.74169805621746,
+    "scale": 1.0,
+    "seed": 9,
+    "upgrades": 5,
+    "worst_residual": 12.414881897465408
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      12.414881897465408,
+      7.320620823250389,
+      3.8860386081756717
+    ],
+    "risk_reduction_pct": 70.74169805621746,
+    "scale": 2.0,
+    "seed": 9,
+    "upgrades": 5,
+    "worst_residual": 12.414881897465408
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      13.119561457235804,
+      7.68290786623299,
+      4.060986370052223
+    ],
+    "risk_reduction_pct": 70.97781403243462,
+    "scale": 0.5,
+    "seed": 10,
+    "upgrades": 5,
+    "worst_residual": 13.119561457235804
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      13.119561457235804,
+      7.68290786623299,
+      4.060986370052223
+    ],
+    "risk_reduction_pct": 70.97781403243462,
+    "scale": 1.0,
+    "seed": 10,
+    "upgrades": 5,
+    "worst_residual": 13.119561457235804
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      13.119561457235804,
+      7.68290786623299,
+      4.060986370052223
+    ],
+    "risk_reduction_pct": 70.97781403243462,
+    "scale": 2.0,
+    "seed": 10,
+    "upgrades": 5,
+    "worst_residual": 13.119561457235804
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.164658156104464,
+      5.951296138830277,
+      3.146440196459211
+    ],
+    "risk_reduction_pct": 78.53815681354018,
+    "scale": 0.5,
+    "seed": 11,
+    "upgrades": 5,
+    "worst_residual": 10.164658156104464
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.164658156104464,
+      5.951296138830277,
+      3.146440196459211
+    ],
+    "risk_reduction_pct": 78.53815681354018,
+    "scale": 1.0,
+    "seed": 11,
+    "upgrades": 5,
+    "worst_residual": 10.164658156104464
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.164658156104464,
+      5.951296138830277,
+      3.146440196459211
+    ],
+    "risk_reduction_pct": 78.53815681354018,
+    "scale": 2.0,
+    "seed": 11,
+    "upgrades": 5,
+    "worst_residual": 10.164658156104464
+  },
+  {
+    "cost": 7,
+    "headroom_ok": true,
+    "mask": 517,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      35.9207601104755,
+      23.247163127040555,
+      13.178742306076566
+    ],
+    "risk_reduction_pct": 26.396471220798812,
+    "scale": 0.5,
+    "seed": 12,
+    "upgrades": 3,
+    "worst_residual": 35.9207601104755
+  },
+  {
+    "cost": 16,
+    "headroom_ok": true,
+    "mask": 901,
+    "max_path_extra_bytes": 6500.24,
+    "max_path_extra_us": 10848.9155,
+    "risk_by_scenario": [
+      34.15116637504674,
+      22.248549679384134,
+      12.662798186329509
+    ],
+    "risk_reduction_pct": 30.02246195798092,
+    "scale": 1.0,
+    "seed": 12,
+    "upgrades": 5,
+    "worst_residual": 34.15116637504674
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 1927,
+    "max_path_extra_bytes": 9745.24,
+    "max_path_extra_us": 16272.963649999998,
+    "risk_by_scenario": [
+      27.48283510037016,
+      18.329212255445793,
+      10.587732238075631
+    ],
+    "risk_reduction_pct": 43.68622384318029,
+    "scale": 2.0,
+    "seed": 12,
+    "upgrades": 7,
+    "worst_residual": 27.48283510037016
+  },
+  {
+    "cost": 8,
+    "headroom_ok": true,
+    "mask": 577,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      22.30041473797713,
+      13.329565067382456,
+      7.138555861065035
+    ],
+    "risk_reduction_pct": 47.940161348225104,
+    "scale": 0.5,
+    "seed": 13,
+    "upgrades": 3,
+    "worst_residual": 22.30041473797713
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 1601,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      17.65302902316703,
+      10.494878173120348,
+      5.603373109971176
+    ],
+    "risk_reduction_pct": 58.78938336083436,
+    "scale": 1.0,
+    "seed": 13,
+    "upgrades": 4,
+    "worst_residual": 17.65302902316703
+  },
+  {
+    "cost": 17,
+    "headroom_ok": true,
+    "mask": 1633,
+    "max_path_extra_bytes": 6500.24,
+    "max_path_extra_us": 10848.9155,
+    "risk_by_scenario": [
+      14.399859022799962,
+      8.510597347136873,
+      4.528745184205475
+    ],
+    "risk_reduction_pct": 66.38383876966083,
+    "scale": 2.0,
+    "seed": 13,
+    "upgrades": 5,
+    "worst_residual": 14.399859022799962
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      15.52350446806988,
+      9.01743697761394,
+      4.744208464690848
+    ],
+    "risk_reduction_pct": 52.2561183833354,
+    "scale": 0.5,
+    "seed": 14,
+    "upgrades": 5,
+    "worst_residual": 15.52350446806988
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      15.52350446806988,
+      9.01743697761394,
+      4.744208464690848
+    ],
+    "risk_reduction_pct": 52.2561183833354,
+    "scale": 1.0,
+    "seed": 14,
+    "upgrades": 5,
+    "worst_residual": 15.52350446806988
+  },
+  {
+    "cost": 24,
+    "headroom_ok": true,
+    "mask": 2653,
+    "max_path_extra_bytes": 6500.24,
+    "max_path_extra_us": 10848.9155,
+    "risk_by_scenario": [
+      12.205516214140953,
+      7.145036763258153,
+      3.7768132401651133
+    ],
+    "risk_reduction_pct": 62.460878444242105,
+    "scale": 2.0,
+    "seed": 14,
+    "upgrades": 7,
+    "worst_residual": 12.205516214140953
+  },
+  {
+    "cost": 16,
+    "headroom_ok": true,
+    "mask": 85,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      21.289048715134555,
+      13.01302991934348,
+      7.08674692109137
+    ],
+    "risk_reduction_pct": 42.57925061642259,
+    "scale": 0.5,
+    "seed": 15,
+    "upgrades": 4,
+    "worst_residual": 21.289048715134555
+  },
+  {
+    "cost": 16,
+    "headroom_ok": true,
+    "mask": 85,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      21.289048715134555,
+      13.01302991934348,
+      7.08674692109137
+    ],
+    "risk_reduction_pct": 42.57925061642259,
+    "scale": 1.0,
+    "seed": 15,
+    "upgrades": 4,
+    "worst_residual": 21.289048715134555
+  },
+  {
+    "cost": 16,
+    "headroom_ok": true,
+    "mask": 85,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      21.289048715134555,
+      13.01302991934348,
+      7.08674692109137
+    ],
+    "risk_reduction_pct": 42.57925061642259,
+    "scale": 2.0,
+    "seed": 15,
+    "upgrades": 4,
+    "worst_residual": 21.289048715134555
+  },
+  {
+    "cost": 12,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.949158629987624,
+      8.964756633692254,
+      4.807132371873253
+    ],
+    "risk_reduction_pct": 62.95697116460746,
+    "scale": 0.5,
+    "seed": 16,
+    "upgrades": 5,
+    "worst_residual": 14.949158629987624
+  },
+  {
+    "cost": 12,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.949158629987624,
+      8.964756633692254,
+      4.807132371873253
+    ],
+    "risk_reduction_pct": 62.95697116460746,
+    "scale": 1.0,
+    "seed": 16,
+    "upgrades": 5,
+    "worst_residual": 14.949158629987624
+  },
+  {
+    "cost": 12,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.949158629987624,
+      8.964756633692254,
+      4.807132371873253
+    ],
+    "risk_reduction_pct": 62.95697116460746,
+    "scale": 2.0,
+    "seed": 16,
+    "upgrades": 5,
+    "worst_residual": 14.949158629987624
+  },
+  {
+    "cost": 18,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.005584442435229,
+      8.185962078089476,
+      4.320491008699726
+    ],
+    "risk_reduction_pct": 59.750990774143624,
+    "scale": 0.5,
+    "seed": 17,
+    "upgrades": 5,
+    "worst_residual": 14.005584442435229
+  },
+  {
+    "cost": 18,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.005584442435229,
+      8.185962078089476,
+      4.320491008699726
+    ],
+    "risk_reduction_pct": 59.750990774143624,
+    "scale": 1.0,
+    "seed": 17,
+    "upgrades": 5,
+    "worst_residual": 14.005584442435229
+  },
+  {
+    "cost": 18,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.005584442435229,
+      8.185962078089476,
+      4.320491008699726
+    ],
+    "risk_reduction_pct": 59.750990774143624,
+    "scale": 2.0,
+    "seed": 17,
+    "upgrades": 5,
+    "worst_residual": 14.005584442435229
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.319167801323502,
+      5.976407620724569,
+      3.1380760419070786
+    ],
+    "risk_reduction_pct": 69.47582164553219,
+    "scale": 0.5,
+    "seed": 18,
+    "upgrades": 5,
+    "worst_residual": 10.319167801323502
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.319167801323502,
+      5.976407620724569,
+      3.1380760419070786
+    ],
+    "risk_reduction_pct": 69.47582164553219,
+    "scale": 1.0,
+    "seed": 18,
+    "upgrades": 5,
+    "worst_residual": 10.319167801323502
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      10.319167801323502,
+      5.976407620724569,
+      3.1380760419070786
+    ],
+    "risk_reduction_pct": 69.47582164553219,
+    "scale": 2.0,
+    "seed": 18,
+    "upgrades": 5,
+    "worst_residual": 10.319167801323502
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      12.334375992211438,
+      7.218561700060325,
+      3.8128689766531174
+    ],
+    "risk_reduction_pct": 67.56258519075497,
+    "scale": 0.5,
+    "seed": 19,
+    "upgrades": 5,
+    "worst_residual": 12.334375992211438
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      12.334375992211438,
+      7.218561700060325,
+      3.8128689766531174
+    ],
+    "risk_reduction_pct": 67.56258519075497,
+    "scale": 1.0,
+    "seed": 19,
+    "upgrades": 5,
+    "worst_residual": 12.334375992211438
+  },
+  {
+    "cost": 27,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      11.404898849249419,
+      6.651624321207903,
+      3.5058324264343455
+    ],
+    "risk_reduction_pct": 70.00695981181478,
+    "scale": 2.0,
+    "seed": 19,
+    "upgrades": 6,
+    "worst_residual": 11.404898849249419
+  },
+  {
+    "cost": 15,
+    "headroom_ok": true,
+    "mask": 85,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      22.358616502811262,
+      13.839214176894505,
+      7.607152281828455
+    ],
+    "risk_reduction_pct": 35.402110937019295,
+    "scale": 0.5,
+    "seed": 20,
+    "upgrades": 4,
+    "worst_residual": 22.358616502811262
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 1109,
+    "max_path_extra_bytes": 3255.24,
+    "max_path_extra_us": 5424.8673499999995,
+    "risk_by_scenario": [
+      21.252620418168288,
+      13.215080772109241,
+      7.284687206986543
+    ],
+    "risk_reduction_pct": 38.59752387193299,
+    "scale": 1.0,
+    "seed": 20,
+    "upgrades": 5,
+    "worst_residual": 21.252620418168288
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 1109,
+    "max_path_extra_bytes": 3255.24,
+    "max_path_extra_us": 5424.8673499999995,
+    "risk_by_scenario": [
+      21.252620418168288,
+      13.215080772109241,
+      7.284687206986543
+    ],
+    "risk_reduction_pct": 38.59752387193299,
+    "scale": 2.0,
+    "seed": 20,
+    "upgrades": 5,
+    "worst_residual": 21.252620418168288
+  },
+  {
+    "cost": 17,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      20.25880779201085,
+      13.154194791975982,
+      7.521143800478718
+    ],
+    "risk_reduction_pct": 43.33653329305644,
+    "scale": 0.5,
+    "seed": 21,
+    "upgrades": 4,
+    "worst_residual": 20.25880779201085
+  },
+  {
+    "cost": 17,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      20.25880779201085,
+      13.154194791975982,
+      7.521143800478718
+    ],
+    "risk_reduction_pct": 43.33653329305644,
+    "scale": 1.0,
+    "seed": 21,
+    "upgrades": 4,
+    "worst_residual": 20.25880779201085
+  },
+  {
+    "cost": 23,
+    "headroom_ok": true,
+    "mask": 2637,
+    "max_path_extra_bytes": 6500.24,
+    "max_path_extra_us": 10848.9155,
+    "risk_by_scenario": [
+      16.78081365034381,
+      11.148291526806661,
+      6.471201517897207
+    ],
+    "risk_reduction_pct": 53.06441102784657,
+    "scale": 2.0,
+    "seed": 21,
+    "upgrades": 6,
+    "worst_residual": 16.78081365034381
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.45984637073927,
+      10.368991202519423,
+      5.52589541712422
+    ],
+    "risk_reduction_pct": 59.42830670801212,
+    "scale": 0.5,
+    "seed": 22,
+    "upgrades": 5,
+    "worst_residual": 17.45984637073927
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.45984637073927,
+      10.368991202519423,
+      5.52589541712422
+    ],
+    "risk_reduction_pct": 59.42830670801212,
+    "scale": 1.0,
+    "seed": 22,
+    "upgrades": 5,
+    "worst_residual": 17.45984637073927
+  },
+  {
+    "cost": 17,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      14.705560988727706,
+      8.730489571071963,
+      4.652108650424852
+    ],
+    "risk_reduction_pct": 65.82847881633334,
+    "scale": 2.0,
+    "seed": 22,
+    "upgrades": 6,
+    "worst_residual": 14.705560988727706
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.43531826320269,
+      10.359377393176693,
+      5.523052880859079
+    ],
+    "risk_reduction_pct": 47.490265740280336,
+    "scale": 0.5,
+    "seed": 23,
+    "upgrades": 5,
+    "worst_residual": 17.43531826320269
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.43531826320269,
+      10.359377393176693,
+      5.523052880859079
+    ],
+    "risk_reduction_pct": 47.490265740280336,
+    "scale": 1.0,
+    "seed": 23,
+    "upgrades": 5,
+    "worst_residual": 17.43531826320269
+  },
+  {
+    "cost": 15,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      16.184475378366578,
+      9.63430040548862,
+      5.142402553002917
+    ],
+    "risk_reduction_pct": 51.25741392145385,
+    "scale": 2.0,
+    "seed": 23,
+    "upgrades": 6,
+    "worst_residual": 16.184475378366578
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      23.92678738080596,
+      15.579052982795218,
+      8.878636699378834
+    ],
+    "risk_reduction_pct": 51.70348428258426,
+    "scale": 0.5,
+    "seed": 24,
+    "upgrades": 4,
+    "worst_residual": 23.92678738080596
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      23.92678738080596,
+      15.579052982795218,
+      8.878636699378834
+    ],
+    "risk_reduction_pct": 51.70348428258426,
+    "scale": 1.0,
+    "seed": 24,
+    "upgrades": 4,
+    "worst_residual": 23.92678738080596
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      23.92678738080596,
+      15.579052982795218,
+      8.878636699378834
+    ],
+    "risk_reduction_pct": 51.70348428258426,
+    "scale": 2.0,
+    "seed": 24,
+    "upgrades": 4,
+    "worst_residual": 23.92678738080596
+  },
+  {
+    "cost": 7,
+    "headroom_ok": true,
+    "mask": 592,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      19.905255194317554,
+      12.97096626894343,
+      7.399218921515841
+    ],
+    "risk_reduction_pct": 38.83427734966451,
+    "scale": 0.5,
+    "seed": 25,
+    "upgrades": 3,
+    "worst_residual": 19.905255194317554
+  },
+  {
+    "cost": 7,
+    "headroom_ok": true,
+    "mask": 592,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      19.905255194317554,
+      12.97096626894343,
+      7.399218921515841
+    ],
+    "risk_reduction_pct": 38.83427734966451,
+    "scale": 1.0,
+    "seed": 25,
+    "upgrades": 3,
+    "worst_residual": 19.905255194317554
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 3672,
+    "max_path_extra_bytes": 6500.24,
+    "max_path_extra_us": 10848.9155,
+    "risk_by_scenario": [
+      18.041027090212904,
+      11.862588140791269,
+      6.807528498115707
+    ],
+    "risk_reduction_pct": 44.56275749520806,
+    "scale": 2.0,
+    "seed": 25,
+    "upgrades": 6,
+    "worst_residual": 18.041027090212904
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      18.325701842516615,
+      10.85797442880357,
+      5.780422851704385
+    ],
+    "risk_reduction_pct": 64.94594022676354,
+    "scale": 0.5,
+    "seed": 26,
+    "upgrades": 5,
+    "worst_residual": 18.325701842516615
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      18.325701842516615,
+      10.85797442880357,
+      5.780422851704385
+    ],
+    "risk_reduction_pct": 64.94594022676354,
+    "scale": 1.0,
+    "seed": 26,
+    "upgrades": 5,
+    "worst_residual": 18.325701842516615
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      18.325701842516615,
+      10.85797442880357,
+      5.780422851704385
+    ],
+    "risk_reduction_pct": 64.94594022676354,
+    "scale": 2.0,
+    "seed": 26,
+    "upgrades": 5,
+    "worst_residual": 18.325701842516615
+  },
+  {
+    "cost": 22,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      11.266001357385456,
+      6.54988752446593,
+      3.447022366194332
+    ],
+    "risk_reduction_pct": 69.97084926255779,
+    "scale": 0.5,
+    "seed": 27,
+    "upgrades": 5,
+    "worst_residual": 11.266001357385456
+  },
+  {
+    "cost": 24,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      11.030995162554646,
+      6.420901494529166,
+      3.381454567158344
+    ],
+    "risk_reduction_pct": 70.5972504340951,
+    "scale": 1.0,
+    "seed": 27,
+    "upgrades": 6,
+    "worst_residual": 11.030995162554646
+  },
+  {
+    "cost": 24,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      11.030995162554646,
+      6.420901494529166,
+      3.381454567158344
+    ],
+    "risk_reduction_pct": 70.5972504340951,
+    "scale": 2.0,
+    "seed": 27,
+    "upgrades": 6,
+    "worst_residual": 11.030995162554646
+  },
+  {
+    "cost": 17,
+    "headroom_ok": true,
+    "mask": 593,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      30.095986308796448,
+      19.188336906426954,
+      10.768773579854246
+    ],
+    "risk_reduction_pct": 36.60761130318199,
+    "scale": 0.5,
+    "seed": 28,
+    "upgrades": 4,
+    "worst_residual": 30.095986308796448
+  },
+  {
+    "cost": 17,
+    "headroom_ok": true,
+    "mask": 593,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      30.095986308796448,
+      19.188336906426954,
+      10.768773579854246
+    ],
+    "risk_reduction_pct": 36.60761130318199,
+    "scale": 1.0,
+    "seed": 28,
+    "upgrades": 4,
+    "worst_residual": 30.095986308796448
+  },
+  {
+    "cost": 28,
+    "headroom_ok": true,
+    "mask": 1649,
+    "max_path_extra_bytes": 6510.48,
+    "max_path_extra_us": 10849.734699999999,
+    "risk_by_scenario": [
+      25.37435422534805,
+      16.379476966802738,
+      9.270853408369614
+    ],
+    "risk_reduction_pct": 46.55297522135481,
+    "scale": 2.0,
+    "seed": 28,
+    "upgrades": 6,
+    "worst_residual": 25.37435422534805
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      11.755262811975108,
+      6.922223695608778,
+      3.670906207266039
+    ],
+    "risk_reduction_pct": 73.05885839323163,
+    "scale": 0.5,
+    "seed": 29,
+    "upgrades": 5,
+    "worst_residual": 11.755262811975108
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      11.755262811975108,
+      6.922223695608778,
+      3.670906207266039
+    ],
+    "risk_reduction_pct": 73.05885839323163,
+    "scale": 1.0,
+    "seed": 29,
+    "upgrades": 5,
+    "worst_residual": 11.755262811975108
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      11.755262811975108,
+      6.922223695608778,
+      3.670906207266039
+    ],
+    "risk_reduction_pct": 73.05885839323163,
+    "scale": 2.0,
+    "seed": 29,
+    "upgrades": 5,
+    "worst_residual": 11.755262811975108
+  },
+  {
+    "cost": 16,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      24.318300766067875,
+      14.883851482144365,
+      8.102317184572804
+    ],
+    "risk_reduction_pct": 27.364205624790312,
+    "scale": 0.5,
+    "seed": 30,
+    "upgrades": 4,
+    "worst_residual": 24.318300766067875
+  },
+  {
+    "cost": 16,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      24.318300766067875,
+      14.883851482144365,
+      8.102317184572804
+    ],
+    "risk_reduction_pct": 27.364205624790312,
+    "scale": 1.0,
+    "seed": 30,
+    "upgrades": 4,
+    "worst_residual": 24.318300766067875
+  },
+  {
+    "cost": 16,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      24.318300766067875,
+      14.883851482144365,
+      8.102317184572804
+    ],
+    "risk_reduction_pct": 27.364205624790312,
+    "scale": 2.0,
+    "seed": 30,
+    "upgrades": 4,
+    "worst_residual": 24.318300766067875
+  },
+  {
+    "cost": 12,
+    "headroom_ok": true,
+    "mask": 596,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      31.12726638695995,
+      20.315703500642993,
+      11.615759752652703
+    ],
+    "risk_reduction_pct": 41.45886383388995,
+    "scale": 0.5,
+    "seed": 31,
+    "upgrades": 4,
+    "worst_residual": 31.12726638695995
+  },
+  {
+    "cost": 12,
+    "headroom_ok": true,
+    "mask": 596,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      31.12726638695995,
+      20.315703500642993,
+      11.615759752652703
+    ],
+    "risk_reduction_pct": 41.45886383388995,
+    "scale": 1.0,
+    "seed": 31,
+    "upgrades": 4,
+    "worst_residual": 31.12726638695995
+  },
+  {
+    "cost": 16,
+    "headroom_ok": true,
+    "mask": 1620,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      30.463668736174164,
+      19.941223457771834,
+      11.422280707747557
+    ],
+    "risk_reduction_pct": 42.706893774946245,
+    "scale": 2.0,
+    "seed": 31,
+    "upgrades": 5,
+    "worst_residual": 30.463668736174164
+  },
+  {
+    "cost": 23,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.82706993798548,
+      10.462938525790824,
+      5.536076160108509
+    ],
+    "risk_reduction_pct": 55.98214873417898,
+    "scale": 0.5,
+    "seed": 32,
+    "upgrades": 5,
+    "worst_residual": 17.82706993798548
+  },
+  {
+    "cost": 23,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      17.82706993798548,
+      10.462938525790824,
+      5.536076160108509
+    ],
+    "risk_reduction_pct": 55.98214873417898,
+    "scale": 1.0,
+    "seed": 32,
+    "upgrades": 5,
+    "worst_residual": 17.82706993798548
+  },
+  {
+    "cost": 24,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      15.96811565206144,
+      9.32906376808598,
+      4.922003059670965
+    ],
+    "risk_reduction_pct": 60.57220046743714,
+    "scale": 2.0,
+    "seed": 32,
+    "upgrades": 6,
+    "worst_residual": 15.96811565206144
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 85,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      24.31619279524406,
+      14.74935135417816,
+      7.9783656219630785
+    ],
+    "risk_reduction_pct": 39.66499157590228,
+    "scale": 0.5,
+    "seed": 33,
+    "upgrades": 4,
+    "worst_residual": 24.31619279524406
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 85,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      24.31619279524406,
+      14.74935135417816,
+      7.9783656219630785
+    ],
+    "risk_reduction_pct": 39.66499157590228,
+    "scale": 1.0,
+    "seed": 33,
+    "upgrades": 4,
+    "worst_residual": 24.31619279524406
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 85,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      24.31619279524406,
+      14.74935135417816,
+      7.9783656219630785
+    ],
+    "risk_reduction_pct": 39.66499157590228,
+    "scale": 2.0,
+    "seed": 33,
+    "upgrades": 4,
+    "worst_residual": 24.31619279524406
+  },
+  {
+    "cost": 12,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      9.074932496731105,
+      5.199735022506443,
+      2.7125853817192045
+    ],
+    "risk_reduction_pct": 78.9554496830569,
+    "scale": 0.5,
+    "seed": 34,
+    "upgrades": 5,
+    "worst_residual": 9.074932496731105
+  },
+  {
+    "cost": 12,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      9.074932496731105,
+      5.199735022506443,
+      2.7125853817192045
+    ],
+    "risk_reduction_pct": 78.9554496830569,
+    "scale": 1.0,
+    "seed": 34,
+    "upgrades": 5,
+    "worst_residual": 9.074932496731105
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      5.947825284640828,
+      3.3870425532862614,
+      1.7609595620788001
+    ],
+    "risk_reduction_pct": 86.20713613857758,
+    "scale": 2.0,
+    "seed": 34,
+    "upgrades": 6,
+    "worst_residual": 5.947825284640828
+  },
+  {
+    "cost": 8,
+    "headroom_ok": true,
+    "mask": 81,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      27.716252656417158,
+      17.76223859814587,
+      10.022168602413277
+    ],
+    "risk_reduction_pct": 18.177152318304035,
+    "scale": 0.5,
+    "seed": 35,
+    "upgrades": 3,
+    "worst_residual": 27.716252656417158
+  },
+  {
+    "cost": 8,
+    "headroom_ok": true,
+    "mask": 81,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      27.716252656417158,
+      17.76223859814587,
+      10.022168602413277
+    ],
+    "risk_reduction_pct": 18.177152318304035,
+    "scale": 1.0,
+    "seed": 35,
+    "upgrades": 3,
+    "worst_residual": 27.716252656417158
+  },
+  {
+    "cost": 17,
+    "headroom_ok": true,
+    "mask": 465,
+    "max_path_extra_bytes": 6510.48,
+    "max_path_extra_us": 10849.734699999999,
+    "risk_by_scenario": [
+      26.893730974509328,
+      17.310787493367194,
+      9.792681305787319
+    ],
+    "risk_reduction_pct": 20.605368972551286,
+    "scale": 2.0,
+    "seed": 35,
+    "upgrades": 5,
+    "worst_residual": 26.893730974509328
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 593,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      21.2592294598974,
+      13.695534745082597,
+      7.752458806258646
+    ],
+    "risk_reduction_pct": 57.89760223002556,
+    "scale": 0.5,
+    "seed": 36,
+    "upgrades": 4,
+    "worst_residual": 21.2592294598974
+  },
+  {
+    "cost": 14,
+    "headroom_ok": true,
+    "mask": 593,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      21.2592294598974,
+      13.695534745082597,
+      7.752458806258646
+    ],
+    "risk_reduction_pct": 57.89760223002556,
+    "scale": 1.0,
+    "seed": 36,
+    "upgrades": 4,
+    "worst_residual": 21.2592294598974
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 2649,
+    "max_path_extra_bytes": 6500.24,
+    "max_path_extra_us": 10848.9155,
+    "risk_by_scenario": [
+      16.451160874150258,
+      10.781778046402664,
+      6.180469166346092
+    ],
+    "risk_reduction_pct": 67.41964142172361,
+    "scale": 2.0,
+    "seed": 36,
+    "upgrades": 6,
+    "worst_residual": 16.451160874150258
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      19.37639791247146,
+      11.532894463941348,
+      6.16096959581608
+    ],
+    "risk_reduction_pct": 55.37603318619093,
+    "scale": 0.5,
+    "seed": 37,
+    "upgrades": 4,
+    "worst_residual": 19.37639791247146
+  },
+  {
+    "cost": 13,
+    "headroom_ok": true,
+    "mask": 581,
+    "max_path_extra_bytes": 20.48,
+    "max_path_extra_us": 1.6384,
+    "risk_by_scenario": [
+      19.37639791247146,
+      11.532894463941348,
+      6.16096959581608
+    ],
+    "risk_reduction_pct": 55.37603318619093,
+    "scale": 1.0,
+    "seed": 37,
+    "upgrades": 4,
+    "worst_residual": 19.37639791247146
+  },
+  {
+    "cost": 24,
+    "headroom_ok": true,
+    "mask": 1637,
+    "max_path_extra_bytes": 6500.24,
+    "max_path_extra_us": 10848.9155,
+    "risk_by_scenario": [
+      15.171115313433887,
+      9.079884036143097,
+      4.867301052497713
+    ],
+    "risk_reduction_pct": 65.06082558103321,
+    "scale": 2.0,
+    "seed": 37,
+    "upgrades": 6,
+    "worst_residual": 15.171115313433887
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      13.079189416363485,
+      7.617846598118424,
+      4.012786480999473
+    ],
+    "risk_reduction_pct": 67.92184796429387,
+    "scale": 0.5,
+    "seed": 38,
+    "upgrades": 5,
+    "worst_residual": 13.079189416363485
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      12.96168631894808,
+      7.553353583150042,
+      3.980002581481479
+    ],
+    "risk_reduction_pct": 68.21003724755649,
+    "scale": 1.0,
+    "seed": 38,
+    "upgrades": 6,
+    "worst_residual": 12.96168631894808
+  },
+  {
+    "cost": 20,
+    "headroom_ok": true,
+    "mask": 1621,
+    "max_path_extra_bytes": 3265.48,
+    "max_path_extra_us": 5425.686549999999,
+    "risk_by_scenario": [
+      12.96168631894808,
+      7.553353583150042,
+      3.980002581481479
+    ],
+    "risk_reduction_pct": 68.21003724755649,
+    "scale": 2.0,
+    "seed": 38,
+    "upgrades": 6,
+    "worst_residual": 12.96168631894808
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.789358018058953,
+      8.625419733289224,
+      4.546820958866243
+    ],
+    "risk_reduction_pct": 68.4610179823119,
+    "scale": 0.5,
+    "seed": 39,
+    "upgrades": 5,
+    "worst_residual": 14.789358018058953
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.789358018058953,
+      8.625419733289224,
+      4.546820958866243
+    ],
+    "risk_reduction_pct": 68.4610179823119,
+    "scale": 1.0,
+    "seed": 39,
+    "upgrades": 5,
+    "worst_residual": 14.789358018058953
+  },
+  {
+    "cost": 19,
+    "headroom_ok": true,
+    "mask": 597,
+    "max_path_extra_bytes": 30.72,
+    "max_path_extra_us": 2.4576000000000002,
+    "risk_by_scenario": [
+      14.789358018058953,
+      8.625419733289224,
+      4.546820958866243
+    ],
+    "risk_reduction_pct": 68.4610179823119,
+    "scale": 2.0,
+    "seed": 39,
+    "upgrades": 5,
+    "worst_residual": 14.789358018058953
+  }
+]

@@ -1,0 +1,36 @@
+test_binomial (test_extended.EvidenceTests.test_binomial) ... ok
+test_common_mode_floor (test_extended.EvidenceTests.test_common_mode_floor) ... ok
+test_monte_carlo (test_extended.EvidenceTests.test_monte_carlo) ... ok
+test_scripted_signatures (test_extended.EvidenceTests.test_scripted_signatures) ... ok
+test_signed_cross_link (test_extended.InventoryTests.test_signed_cross_link) ... ok
+test_unknown_asset_link (test_extended.InventoryTests.test_unknown_asset_link) ... ok
+test_graph_varies (test_extended.StageTests.test_graph_varies) ... ok
+test_independent_staging_oracle (test_extended.StageTests.test_independent_staging_oracle) ... ok
+test_lookahead_dominates (test_extended.StageTests.test_lookahead_dominates) ... ok
+test_non_ordered_scenarios (test_extended.StageTests.test_non_ordered_scenarios) ... ok
+test_release_and_budget (test_extended.StageTests.test_release_and_budget) ... ok
+test_invalid_mode (test_extended.WorkflowTests.test_invalid_mode) ... ok
+test_measured_workflow_smoke (test_extended.WorkflowTests.test_measured_workflow_smoke) ... ok
+test_queue_formula (test_extended.WorkflowTests.test_queue_formula) ... ok
+test_workflow_guards (test_extended.WorkflowTests.test_workflow_guards) ... ok
+test_all_adversarial_cases (test_research.IntegrationTests.test_all_adversarial_cases) ... ok
+test_benchmark_smoke (test_research.IntegrationTests.test_benchmark_smoke) ... ok
+test_bom_crosslink (test_research.IntegrationTests.test_bom_crosslink) ... ok
+test_evidence_gate (test_research.IntegrationTests.test_evidence_gate) ... ok
+test_mldsa_tamper (test_research.IntegrationTests.test_mldsa_tamper) ... ok
+test_mlkem_roundtrip_tamper (test_research.IntegrationTests.test_mlkem_roundtrip_tamper) ... ok
+test_bootstrap_constant (test_research.MathTests.test_bootstrap_constant) ... ok
+test_cdf (test_research.MathTests.test_cdf) ... ok
+test_closed_form (test_research.MathTests.test_closed_form) ... ok
+test_cost_and_constraints (test_research.MathTests.test_cost_and_constraints) ... ok
+test_greedy_bundle_trap (test_research.MathTests.test_greedy_bundle_trap) ... ok
+test_independent_scalar_oracle (test_research.MathTests.test_independent_scalar_oracle) ... ok
+test_masks_bijection (test_research.MathTests.test_masks_bijection) ... ok
+test_milp_equivalence (test_research.MathTests.test_milp_equivalence) ... ok
+test_monotone_risk (test_research.MathTests.test_monotone_risk) ... ok
+test_worst_case_is_shortest_mean (test_research.MathTests.test_worst_case_is_shortest_mean) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 2.239s
+
+OK

@@ -1,0 +1,14 @@
+{
+  "api-transport": true,
+  "archive-key-wrap": true,
+  "audit-attestation": true,
+  "clearing-signature": false,
+  "clearing-transport": true,
+  "fraud-agent-attestation": true,
+  "fraud-agent-link": true,
+  "gateway-signing": false,
+  "reconciliation-signature": true,
+  "routing-signature": true,
+  "routing-transport": true,
+  "settlement-signature": false
+}

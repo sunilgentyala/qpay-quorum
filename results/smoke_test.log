@@ -1,0 +1,8 @@
+Completed 3 paired instances, 45 strategy-budget rows; 11 evidence checks.
+{
+  "instances": 9,
+  "maximum_absolute_objective_error": 3.552713678800501e-15,
+  "tolerance": 1e-06,
+  "status": "PASS"
+}
+Figure generation: PASS

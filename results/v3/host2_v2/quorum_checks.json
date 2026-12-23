@@ -1,0 +1,68 @@
+[
+  {
+    "case": "two valid",
+    "expected": true,
+    "observed": true,
+    "pass": true
+  },
+  {
+    "case": "three valid",
+    "expected": true,
+    "observed": true,
+    "pass": true
+  },
+  {
+    "case": "one insufficient",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  },
+  {
+    "case": "duplicate role",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  },
+  {
+    "case": "corrupt signature",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  },
+  {
+    "case": "untrusted signer",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  },
+  {
+    "case": "stale snapshot",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  },
+  {
+    "case": "stale epoch",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  },
+  {
+    "case": "negative assertion",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  },
+  {
+    "case": "two insufficient for all",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  },
+  {
+    "case": "same pinned keys",
+    "expected": false,
+    "observed": false,
+    "pass": true
+  }
+]

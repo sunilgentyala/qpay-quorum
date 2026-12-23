@@ -1,0 +1,158 @@
+[
+  {
+    "analytic": {
+      "false_admission": 0.221312,
+      "true_admission": 0.9994879999999999
+    },
+    "common_failure": 0.0,
+    "simulated": {
+      "false_admission": 0.22253,
+      "true_admission": 0.99957
+    },
+    "threshold": 1,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.018176,
+      "true_admission": 0.9818239999999999
+    },
+    "common_failure": 0.0,
+    "simulated": {
+      "false_admission": 0.01949,
+      "true_admission": 0.98211
+    },
+    "threshold": 2,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.0005120000000000001,
+      "true_admission": 0.778688
+    },
+    "common_failure": 0.0,
+    "simulated": {
+      "false_admission": 0.00054,
+      "true_admission": 0.7784
+    },
+    "threshold": 3,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.22909888,
+      "true_admission": 0.9894931199999999
+    },
+    "common_failure": 0.01,
+    "simulated": {
+      "false_admission": 0.22808,
+      "true_admission": 0.99024
+    },
+    "threshold": 1,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.027994240000000004,
+      "true_admission": 0.9720057599999999
+    },
+    "common_failure": 0.01,
+    "simulated": {
+      "false_admission": 0.02703,
+      "true_admission": 0.97291
+    },
+    "threshold": 2,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.01050688,
+      "true_admission": 0.77090112
+    },
+    "common_failure": 0.01,
+    "simulated": {
+      "false_admission": 0.00987,
+      "true_admission": 0.7729
+    },
+    "threshold": 3,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.2602464,
+      "true_admission": 0.9495135999999998
+    },
+    "common_failure": 0.05,
+    "simulated": {
+      "false_admission": 0.26052,
+      "true_admission": 0.94898
+    },
+    "threshold": 1,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.0672672,
+      "true_admission": 0.9327327999999999
+    },
+    "common_failure": 0.05,
+    "simulated": {
+      "false_admission": 0.06761,
+      "true_admission": 0.93249
+    },
+    "threshold": 2,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.0504864,
+      "true_admission": 0.7397536
+    },
+    "common_failure": 0.05,
+    "simulated": {
+      "false_admission": 0.05104,
+      "true_admission": 0.74122
+    },
+    "threshold": 3,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.2991808,
+      "true_admission": 0.8995392
+    },
+    "common_failure": 0.1,
+    "simulated": {
+      "false_admission": 0.2995,
+      "true_admission": 0.8981
+    },
+    "threshold": 1,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.1163584,
+      "true_admission": 0.8836415999999999
+    },
+    "common_failure": 0.1,
+    "simulated": {
+      "false_admission": 0.11827,
+      "true_admission": 0.8819
+    },
+    "threshold": 2,
+    "trials_per_class": 100000
+  },
+  {
+    "analytic": {
+      "false_admission": 0.1004608,
+      "true_admission": 0.7008192000000001
+    },
+    "common_failure": 0.1,
+    "simulated": {
+      "false_admission": 0.1021,
+      "true_admission": 0.69729
+    },
+    "threshold": 3,
+    "trials_per_class": 100000
+  }
+]

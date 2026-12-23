@@ -1,0 +1,3 @@
+PASS 3 networks / 9 schedules; 12 vote configurations; 120 actual record operations; 72 queue simulations.
+PASS replay: 9 schedules and summaries, 12 quorum settings, 120 frozen records, 72 queue simulations.
+Signed cross-linked inventory example: PASS

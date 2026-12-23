@@ -1,0 +1,68 @@
+[
+  {
+    "authorized": true,
+    "case": "valid",
+    "expected": true,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "missing-role",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "duplicate-role",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "tampered-signature",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "cross-asset",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "stale-snapshot",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "stale-epoch",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "modified-claim",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "untrusted-signer",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "disagreement",
+    "expected": false,
+    "pass": true
+  },
+  {
+    "authorized": false,
+    "case": "same-key-roles",
+    "expected": false,
+    "pass": true
+  }
+]

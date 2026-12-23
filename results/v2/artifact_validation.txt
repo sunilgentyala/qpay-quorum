@@ -1,0 +1,5 @@
+PASS: compiled PDF, 26 nonempty pages, 48 cited entries, 40 unique embedded DOI URI links.
+PASS: v1 120 independently checked optimization objectives.
+PASS: 31 unit/integration tests, full v2 run, smoke and replay logs.
+PDF visual inspection: contact sheets for all 26 pages; 8 figures, tables and equations present; no overfull boxes or missing-character messages.
+DOI metadata was researched; embedded URI checks do not prove HTTP resolution of all DOIs.

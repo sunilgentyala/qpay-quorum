@@ -1,0 +1,84 @@
+{
+  "agents": [
+    {
+      "code_file": "bom2.py",
+      "deployment_privilege": false,
+      "id": "inventory",
+      "kind": "deterministic",
+      "model": null,
+      "permissions": [
+        "read_synthetic_inputs",
+        "propose_or_verify"
+      ],
+      "sha256": "3ab0ee78f0f24d1d9e0cf1653245ebcc788c1fda83033797b78f42b90b9fe1f9"
+    },
+    {
+      "code_file": "workflow.py",
+      "deployment_privilege": false,
+      "id": "runtime",
+      "kind": "deterministic",
+      "model": null,
+      "permissions": [
+        "read_synthetic_inputs",
+        "propose_or_verify"
+      ],
+      "sha256": "65207e71e1abe390eff6115983e7ab7b04cff7eb9855c252b2f7b7bfd7ac3635"
+    },
+    {
+      "code_file": "quorum3.py",
+      "deployment_privilege": false,
+      "id": "verification",
+      "kind": "deterministic",
+      "model": null,
+      "permissions": [
+        "read_synthetic_inputs",
+        "propose_or_verify"
+      ],
+      "sha256": "0605097d992350ca3d677c195920db361f2004b9e11d0399a0cfeb607b726b87"
+    },
+    {
+      "code_file": "staged.py",
+      "deployment_privilege": false,
+      "id": "planner",
+      "kind": "deterministic",
+      "model": null,
+      "permissions": [
+        "read_synthetic_inputs",
+        "propose_or_verify"
+      ],
+      "sha256": "3bbc5b8f780135eac15cc568f8492672d45c07608798efa557dda75ac79b42b4"
+    },
+    {
+      "code_file": "extended.py",
+      "deployment_privilege": false,
+      "id": "evaluation",
+      "kind": "deterministic",
+      "model": null,
+      "permissions": [
+        "read_synthetic_inputs",
+        "propose_or_verify"
+      ],
+      "sha256": "4843925ca9ac290a1a46912272d87f7ad6f6d117a136484a5e743dd99c11b0ed"
+    }
+  ],
+  "role_links": [
+    {
+      "from": "inventory",
+      "to": "verification"
+    },
+    {
+      "from": "runtime",
+      "to": "verification"
+    },
+    {
+      "from": "verification",
+      "to": "planner"
+    },
+    {
+      "from": "planner",
+      "to": "evaluation"
+    }
+  ],
+  "schema": "qpay-aibom-v2",
+  "scope": "synthetic offline"
+}

@@ -1,0 +1,21 @@
+# Changelog
+
+## 0.3.0 (22 December 2026)
+
+- Added exhaustive three-wave planner and tie analysis (`qpay/exact3.py`) with 4 tests (35 total).
+- Found that partial-inventory results depend on tie breaking and solver version; added 200-network, omission and budget sweeps.
+- Added a second-host (Windows) replication in `results/v3/host2_*`.
+
+## 0.2.0 — 21 December 2026
+
+- Added three-wave, crossing-horizon model and complete/partial/myopic ablations.
+- Evaluated three-role signed evidence and an explicitly hypothetical shared-error model.
+- Added actual signed/encrypted CPU record harness and stable-labelled M/G/1 load sensitivity.
+- Linked local inventory examples with signed snapshot evidence and explicit self-issued pins.
+- Added 15 tests (31 total), full/smoke/replay logs, plots, 48-source DOI/source catalog and extended manuscript.
+- Preserved v1 reference observations and calibration, and retained their methodological limitations.
+- No real payment integration, LLM experiment, certification or remote CI execution.
+
+## 0.1.0
+
+- Initial single-wave paired experiment; 40 graphs, 7,000 primitive timings, 120 solver comparisons, 16 tests.

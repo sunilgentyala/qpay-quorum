@@ -1,0 +1,311 @@
+{
+  "aibom_sha256": "9784927ff68dba37ffa03a63f697852ccf2ad8fde674c5c7ba4a1a3cfedb521e",
+  "assets": [
+    {
+      "cost": 6,
+      "current": "X25519",
+      "evidence_source": "generated not observed",
+      "id": "api-transport",
+      "kind": "kem",
+      "owner": "payment-platform",
+      "proposed": "ML-KEM-768",
+      "ready": true,
+      "release_wave": 2
+    },
+    {
+      "cost": 4,
+      "current": "Ed25519",
+      "evidence_source": "generated not observed",
+      "id": "gateway-signing",
+      "kind": "sig",
+      "owner": "payment-platform",
+      "proposed": "ML-DSA-65",
+      "ready": false,
+      "release_wave": 2
+    },
+    {
+      "cost": 1,
+      "current": "X25519",
+      "evidence_source": "generated not observed",
+      "id": "fraud-agent-link",
+      "kind": "kem",
+      "owner": "ai-platform",
+      "proposed": "ML-KEM-768",
+      "ready": true,
+      "release_wave": 0
+    },
+    {
+      "cost": 1,
+      "current": "Ed25519",
+      "evidence_source": "generated not observed",
+      "id": "fraud-agent-attestation",
+      "kind": "sig",
+      "owner": "ai-platform",
+      "proposed": "ML-DSA-65",
+      "ready": true,
+      "release_wave": 0
+    },
+    {
+      "cost": 4,
+      "current": "X25519",
+      "evidence_source": "generated not observed",
+      "id": "routing-transport",
+      "kind": "kem",
+      "owner": "payment-platform",
+      "proposed": "ML-KEM-768",
+      "ready": true,
+      "release_wave": 0
+    },
+    {
+      "cost": 4,
+      "current": "Ed25519",
+      "evidence_source": "generated not observed",
+      "id": "routing-signature",
+      "kind": "sig",
+      "owner": "payment-platform",
+      "proposed": "ML-DSA-65",
+      "ready": true,
+      "release_wave": 1
+    },
+    {
+      "cost": 4,
+      "current": "X25519",
+      "evidence_source": "generated not observed",
+      "id": "clearing-transport",
+      "kind": "kem",
+      "owner": "payment-platform",
+      "proposed": "ML-KEM-768",
+      "ready": true,
+      "release_wave": 0
+    },
+    {
+      "cost": 6,
+      "current": "Ed25519",
+      "evidence_source": "generated not observed",
+      "id": "clearing-signature",
+      "kind": "sig",
+      "owner": "payment-platform",
+      "proposed": "ML-DSA-65",
+      "ready": false,
+      "release_wave": 1
+    },
+    {
+      "cost": 3,
+      "current": "Ed25519",
+      "evidence_source": "generated not observed",
+      "id": "settlement-signature",
+      "kind": "sig",
+      "owner": "payment-platform",
+      "proposed": "ML-DSA-65",
+      "ready": false,
+      "release_wave": 0
+    },
+    {
+      "cost": 6,
+      "current": "X25519",
+      "evidence_source": "generated not observed",
+      "id": "archive-key-wrap",
+      "kind": "kem",
+      "owner": "payment-platform",
+      "proposed": "ML-KEM-768",
+      "ready": true,
+      "release_wave": 1
+    },
+    {
+      "cost": 6,
+      "current": "Ed25519",
+      "evidence_source": "generated not observed",
+      "id": "reconciliation-signature",
+      "kind": "sig",
+      "owner": "payment-platform",
+      "proposed": "ML-DSA-65",
+      "ready": true,
+      "release_wave": 0
+    },
+    {
+      "cost": 2,
+      "current": "Ed25519",
+      "evidence_source": "generated not observed",
+      "id": "audit-attestation",
+      "kind": "sig",
+      "owner": "ai-platform",
+      "proposed": "ML-DSA-65",
+      "ready": true,
+      "release_wave": 1
+    }
+  ],
+  "budgets": [
+    9,
+    9,
+    11
+  ],
+  "flows": [
+    {
+      "assets": [
+        "api-transport",
+        "gateway-signing",
+        "fraud-agent-link",
+        "routing-transport",
+        "routing-signature"
+      ],
+      "auth_impact": 2,
+      "auth_years": 1,
+      "conf_impact": 1,
+      "conf_years": 7,
+      "headroom_bytes": 24000,
+      "headroom_us": 2000.0,
+      "id": "retail-transfer",
+      "static_assets": [
+        "api-transport",
+        "gateway-signing",
+        "routing-transport",
+        "routing-signature"
+      ]
+    },
+    {
+      "assets": [
+        "api-transport",
+        "gateway-signing",
+        "routing-transport",
+        "routing-signature",
+        "clearing-transport",
+        "clearing-signature",
+        "settlement-signature"
+      ],
+      "auth_impact": 7,
+      "auth_years": 4,
+      "conf_impact": 3,
+      "conf_years": 9,
+      "headroom_bytes": 14000,
+      "headroom_us": 30000.0,
+      "id": "instant-payment",
+      "static_assets": [
+        "api-transport",
+        "gateway-signing",
+        "routing-transport",
+        "routing-signature",
+        "clearing-transport",
+        "clearing-signature",
+        "settlement-signature"
+      ]
+    },
+    {
+      "assets": [
+        "api-transport",
+        "gateway-signing",
+        "clearing-signature",
+        "settlement-signature"
+      ],
+      "auth_impact": 10,
+      "auth_years": 5,
+      "conf_impact": 9,
+      "conf_years": 8,
+      "headroom_bytes": 24000,
+      "headroom_us": 6000.0,
+      "id": "cross-border",
+      "static_assets": [
+        "api-transport",
+        "gateway-signing",
+        "clearing-signature",
+        "settlement-signature"
+      ]
+    },
+    {
+      "assets": [
+        "clearing-transport",
+        "clearing-signature",
+        "settlement-signature",
+        "reconciliation-signature"
+      ],
+      "auth_impact": 7,
+      "auth_years": 4,
+      "conf_impact": 9,
+      "conf_years": 15,
+      "headroom_bytes": 14000,
+      "headroom_us": 16000.0,
+      "id": "settlement",
+      "static_assets": [
+        "clearing-transport",
+        "clearing-signature",
+        "settlement-signature",
+        "reconciliation-signature"
+      ]
+    },
+    {
+      "assets": [
+        "fraud-agent-link",
+        "fraud-agent-attestation",
+        "routing-transport",
+        "audit-attestation"
+      ],
+      "auth_impact": 5,
+      "auth_years": 2,
+      "conf_impact": 5,
+      "conf_years": 7,
+      "headroom_bytes": 36000,
+      "headroom_us": 16000.0,
+      "id": "fraud-review",
+      "static_assets": [
+        "routing-transport"
+      ]
+    },
+    {
+      "assets": [
+        "routing-signature",
+        "archive-key-wrap",
+        "reconciliation-signature"
+      ],
+      "auth_impact": 6,
+      "auth_years": 2,
+      "conf_impact": 7,
+      "conf_years": 9,
+      "headroom_bytes": 14000,
+      "headroom_us": 6000.0,
+      "id": "reconciliation",
+      "static_assets": [
+        "routing-signature",
+        "archive-key-wrap",
+        "reconciliation-signature"
+      ]
+    },
+    {
+      "assets": [
+        "archive-key-wrap",
+        "audit-attestation"
+      ],
+      "auth_impact": 3,
+      "auth_years": 5,
+      "conf_impact": 3,
+      "conf_years": 6,
+      "headroom_bytes": 24000,
+      "headroom_us": 16000.0,
+      "id": "audit-export",
+      "static_assets": [
+        "archive-key-wrap"
+      ]
+    },
+    {
+      "assets": [
+        "api-transport",
+        "clearing-signature",
+        "archive-key-wrap",
+        "reconciliation-signature"
+      ],
+      "auth_impact": 8,
+      "auth_years": 5,
+      "conf_impact": 5,
+      "conf_years": 7,
+      "headroom_bytes": 8000,
+      "headroom_us": 6000.0,
+      "id": "archive-read",
+      "static_assets": [
+        "api-transport",
+        "clearing-signature",
+        "reconciliation-signature"
+      ]
+    }
+  ],
+  "schema": "qpay-pqcbom-v2",
+  "scope": "synthetic offline",
+  "seed": 0
+}
