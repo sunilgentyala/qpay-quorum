@@ -67,6 +67,20 @@ def myopic_range(ins, overhead):
     return 100 * (base - ((r[plans[:, 0]] + r[plans[:, 1]] + r[plans[:, 2]]) / 3).max(axis=1)) / base
 
 
+def myopic_least_cost(ins, overhead):
+    """Each wave: least worst-scenario exposure, then least cost, then smallest mask."""
+    x, c, r, within = tables(ins, overhead)
+    idx, release = np.arange(len(x)), np.array(ins["release"])
+    worst, prev, plan = r.max(axis=1), 0, []
+    for t, budget in enumerate(ins["budgets"]):
+        s = idx[within & ~np.any(x & (release > t), axis=1) & ((idx & prev) == prev) & (c - c[prev] <= budget)]
+        s = s[worst[s] <= worst[s].min() + TOL]
+        prev = int(s[np.lexsort((s, c[s]))[0]])
+        plan.append(prev)
+    base = float(r[0].max())
+    return float(100 * (base - (sum(r[m] for m in plan) / 3).max()) / base)
+
+
 def audit(ins, assets):
     """Record every true dependency of the listed assets."""
     chosen = set(int(a) for a in assets)
@@ -86,6 +100,7 @@ def analyse(ins, overhead, draws=20, seed=0):
         out["rules"][rule] = {"mean": float(red[m].mean()), "worst": float(red[m].min()), "members": int(len(m))}
     mr = myopic_range(ins, overhead)
     out["myopic_best"], out["myopic_worst"] = float(mr.max()), float(mr.min())
+    out["myopic_least_cost"] = myopic_least_cost(ins, overhead)
 
     member = bits(ch[tied], n)
     flips = np.flatnonzero((member.max(axis=0) != member.min(axis=0)).any(axis=0))
