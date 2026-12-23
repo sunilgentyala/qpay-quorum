@@ -6,7 +6,7 @@
 
 [![Tests](https://github.com/sunilgentyala/qpay-quorum/actions/workflows/ci.yml/badge.svg)](https://github.com/sunilgentyala/qpay-quorum/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)
-![Version 0.4.1](https://img.shields.io/badge/version-0.4.1-informational)
+![Version 0.5.0](https://img.shields.io/badge/version-0.5.0-informational)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Data: synthetic](https://img.shields.io/badge/data-synthetic-orange)
 
@@ -22,24 +22,24 @@ QPay-Quorum schedules that migration in three waves and compares a planner that 
 
 Mean exposure reduction lost compared with full lookahead, in percentage points, on new networks of 12 assets (1,000 reference, 500 per other family):
 
-| Tie break among optimal schedules | Reference | Heavy-tailed | Shared root | Tiered |
-| --- | --- | --- | --- | --- |
-| Best tie (bound, not a policy) | 1.92 | 1.32 | 1.01 | 3.03 |
-| **Upgrade least documented assets first** | **2.09** | **1.80** | **1.07** | **3.40** |
-| Spend the most budget | 2.43 | 2.21 | 1.19 | 3.58 |
-| Spend the least | 5.42 | 4.54 | 1.68 | 6.34 |
-| Worst tie (bound) | 5.43 | 4.59 | 1.68 | 6.39 |
-| *For comparison: plan one wave at a time* | 1.42 | 2.90 | 1.31 | 3.00 |
+| Planner and tie break | Reference | Heavy-tailed | Shared root | Tiered | Degree-hidden |
+| --- | --- | --- | --- | --- | --- |
+| Partial view, best tie (bound) | 1.92 | 1.32 | 1.01 | 3.03 | 2.50 |
+| Partial view, spend and upgrade least documented first | 2.09 | 1.80 | 1.07 | 3.40 | 2.77 |
+| **Partial view, spend the most budget** | **2.43** | **2.21** | **1.19** | **3.58** | **2.82** |
+| Partial view, spend the least | 5.42 | 4.54 | 1.68 | 6.34 | 4.12 |
+| Partial view, worst tie (bound) | 5.43 | 4.59 | 1.68 | 6.39 | 4.16 |
+| Full view, one wave at a time, spend the most | 0.73 | 1.12 | 0.50 | 1.09 | 1.23 |
 
 ![Mean loss of each tie rule inside the range of tied optima, at 12 and 48 assets](assets/v4_tie_rules.png)
 
-- Saving money is close to the worst available tie break.
-- Recording the dependencies of the assets that differ between optimal schedules reduces the worst-case loss more than recording as many random assets. It is **not** a more accurate finder of missing records: in two of the four families it is no better than chance at that.
-- Missing dependencies do **not** always cost more than planning one wave at a time. That depends on how the network is built.
+- Leaving budget idle is the main problem. Ordering by documentation is a refinement, and adds nothing detectable at 12 assets when heavily used assets are the worst recorded.
+- With the same spend-aware tie rule for both planners, missing dependencies cost more than planning one wave at a time.
+- Recording the dependencies of the assets that differ between optimal schedules reduces the worst-case loss more than recording as many random assets, but gains little once a good tie rule is in use. It is not a more accurate finder of missing records.
 
 ![Worst-tie loss with no audit, a random audit and an audit of the assets that differ between optima](assets/v4_audit.png)
 
-The rules, seeds and hypotheses were fixed in [docs/CONFIRMATORY_PLAN.md](docs/CONFIRMATORY_PLAN.md) before the new networks were generated; one of the four hypotheses (visibility always costs more than one-wave planning) did not hold. The least-documented rule was chosen after it did well on the earlier exploratory data. These figures describe a synthetic model. They are not estimates of risk at any bank.
+Hypotheses and seeds were fixed in [docs/CONFIRMATORY_PLAN.md](docs/CONFIRMATORY_PLAN.md) before the first confirmatory run. The fifth family, the spend-aware one-wave planner and the decision rule were added after review and are marked as such there. The hypothesis comparing the documentation rule with a least-cost one-wave planner held only for the reference generator. The documentation rule was chosen after it did well on exploratory data. These figures describe a synthetic model. They are not estimates of risk at any bank.
 
 ## How it works
 

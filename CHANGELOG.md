@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 (22 December 2026)
+
+- Added after review: `degree_hidden` network family, spend-aware one-wave planner, paired rule differences, proposition and audit statistics, and a Bonferroni decision rule.
+- Fixed platform-dependent tie breaking found by rerunning on macOS; Windows and macOS now agree.
+
 ## 0.4.1 (22 December 2026)
 
 - Fixed: the audit and cumulative-exposure summaries reported the "spend then documented" rule where the primary rule (least documented) was intended. Regenerated `results/v4/`; tie ranges and the main comparison are unchanged.
