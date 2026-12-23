@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 (22 December 2026)
+
+- Fixed: the audit and cumulative-exposure summaries reported the "spend then documented" rule where the primary rule (least documented) was intended. Regenerated `results/v4/`; tie ranges and the main comparison are unchanged.
+
 ## 0.4.0 (22 December 2026)
 
 - `qpay/rules.py`: tie-break rules that use only the partial inventory, myopic tie range, detector audit and a cumulative exposure variant.

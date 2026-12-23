@@ -6,7 +6,7 @@
 
 [![Tests](https://github.com/sunilgentyala/qpay-quorum/actions/workflows/ci.yml/badge.svg)](https://github.com/sunilgentyala/qpay-quorum/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)
-![Version 0.4.0](https://img.shields.io/badge/version-0.4.0-informational)
+![Version 0.4.1](https://img.shields.io/badge/version-0.4.1-informational)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Data: synthetic](https://img.shields.io/badge/data-synthetic-orange)
 

@@ -4,7 +4,7 @@ title: "QPay-Quorum: tied optima and hidden dependencies in post-quantum migrati
 repository-code: "https://github.com/sunilgentyala/qpay-quorum"
 type: software
 license: MIT
-version: 0.4.0
+version: 0.4.1
 authors:
   - family-names: Gentyala
     given-names: Sunil

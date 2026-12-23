@@ -113,7 +113,7 @@ def analyse(ins, overhead, draws=20, seed=0):
     def after(assets):
         seen = audit(ins, assets)
         t = tied_set(seen, overhead, ch)
-        m = rule_members(seen, ch, cost, t, "spend_then_documented")
+        m = rule_members(seen, ch, cost, t, "least_documented")
         return float(red[t].min()), float(red[t].max()), float(red[m].mean())
 
     rng = np.random.default_rng(70000 + seed)
@@ -139,7 +139,7 @@ def analyse(ins, overhead, draws=20, seed=0):
     h_true = 100 * (base - score(truth)) / base
     part = score(seen)
     ht = np.flatnonzero(part <= part.min() + TOL)
-    m = rule_members(ins, ch, cost, ht, "spend_then_documented")
+    m = rule_members(ins, ch, cost, ht, "least_documented")
     out["hndl"] = {"full": float(h_true.max()), "best_tie": float(h_true[ht].max()),
                    "worst_tie": float(h_true[ht].min()), "rule": float(h_true[m].mean())}
     return out
