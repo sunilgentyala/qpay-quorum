@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 (22 December 2026)
+
+- `qpay/rules.py`: tie-break rules that use only the partial inventory, myopic tie range, detector audit and a cumulative exposure variant.
+- `qpay/generators.py`: heavy-tailed, shared-root and tiered network families.
+- `qpay/confirm.py` and `docs/CONFIRMATORY_PLAN.md`: confirmatory run; results in `results/v4/`. Three of four hypotheses held in all tested settings; "visibility costs more than one-wave planning" did not.
+- 2 new tests (39 total), including agreement between the integer-program and enumeration routes.
+
 ## 0.3.1 (22 December 2026)
 
 - `qpay/scale.py`: tie ranges for networks of 24 to 96 assets by repeated integer programs, checked against exhaustive enumeration at 12 assets. Results in `results/v3/scale/`.

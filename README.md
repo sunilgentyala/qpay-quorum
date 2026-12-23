@@ -2,11 +2,11 @@
 
 # QPay-Quorum
 
-### Solver ties and hidden dependencies in post-quantum migration scheduling
+### Tied optima and hidden dependencies in post-quantum migration scheduling
 
 [![Tests](https://github.com/sunilgentyala/qpay-quorum/actions/workflows/ci.yml/badge.svg)](https://github.com/sunilgentyala/qpay-quorum/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)
-![Version 0.3.1](https://img.shields.io/badge/version-0.3.1-informational)
+![Version 0.4.0](https://img.shields.io/badge/version-0.4.0-informational)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Data: synthetic](https://img.shields.io/badge/data-synthetic-orange)
 
@@ -16,33 +16,38 @@
 
 In what order should a payment network replace its quantum-vulnerable keys and signatures when its inventory of dependencies is incomplete?
 
-QPay-Quorum schedules that migration in three waves and compares a planner that sees the whole dependency graph with one that sees only part of it. The partial planner often has **several optimal schedules that it cannot tell apart, but which perform differently on the real graph**. Reporting whichever one a solver returns can change the conclusion, so this repository reports the whole range.
+QPay-Quorum schedules that migration in three waves and compares a planner that sees the whole dependency graph with one that sees only part of it. The partial planner often has **several optimal schedules that it cannot tell apart, but which perform differently on the real graph**. This repository reports the whole range, and tests which tie-break rule a planner should use.
 
 ## Results
 
-Exposure reduction lost compared with full lookahead, in percentage points:
+Mean exposure reduction lost compared with full lookahead, in percentage points, on new networks of 12 assets (1,000 reference, 500 per other family):
 
-| Networks | Missing dependencies (best to worst tie) | Planning one wave at a time |
-| --- | --- | --- |
-| 200 networks of 12 assets (enumerated) | **2.16 to 5.77** | 1.27 |
-| 100 networks of 96 assets (integer programs) | **1.21 to 4.19** | 0.12 |
+| Tie break among optimal schedules | Reference | Heavy-tailed | Shared root | Tiered |
+| --- | --- | --- | --- | --- |
+| Best tie (bound, not a policy) | 1.92 | 1.32 | 1.01 | 3.03 |
+| **Upgrade least documented assets first** | **2.09** | **1.80** | **1.07** | **3.40** |
+| Spend the most budget | 2.43 | 2.21 | 1.19 | 3.58 |
+| Spend the least | 5.42 | 4.54 | 1.68 | 6.34 |
+| Worst tie (bound) | 5.43 | 4.59 | 1.68 | 6.39 |
+| *For comparison: plan one wave at a time* | 1.42 | 2.90 | 1.31 | 3.00 |
 
-![For each of 36 networks, the range of outcomes over all tied optima of the partial planner, against full lookahead](assets/v3_tie_ranges.png)
+![Mean loss of each tie rule inside the range of tied optima, at 12 and 48 assets](assets/v4_tie_rules.png)
 
-*Each bar spans every optimal schedule of the partial planner on one network.*
+- Saving money is close to the worst available tie break.
+- Recording the dependencies of the assets that differ between optimal schedules reduces the worst-case loss more than recording as many random assets. It is **not** a more accurate finder of missing records: in two of the four families it is no better than chance at that.
+- Missing dependencies do **not** always cost more than planning one wave at a time. That depends on how the network is built.
 
-![Loss against full lookahead as more dependencies are omitted](assets/v3_omission.png)
+![Worst-tie loss with no audit, a random audit and an audit of the assets that differ between optima](assets/v4_audit.png)
 
-*The more dependencies are missing, the wider the range of outcomes the planner cannot distinguish.*
-
-These figures describe a synthetic model. They are not estimates of risk at any bank.
+The rules, seeds and hypotheses were fixed in [docs/CONFIRMATORY_PLAN.md](docs/CONFIRMATORY_PLAN.md) before the new networks were generated; one of the four hypotheses (visibility always costs more than one-wave planning) did not hold. The least-documented rule was chosen after it did well on the earlier exploratory data. These figures describe a synthetic model. They are not estimates of risk at any bank.
 
 ## How it works
 
 ![Research architecture: inventories and signed evidence feed a readiness gate, a migration planner and an evaluation step](assets/architecture_v2.png)
 
 - **Planner:** budgets, release dates, latency and payload limits, and three crossing threat scenarios, solved as a mixed-integer program.
-- **Tie analysis:** exhaustive enumeration at 12 assets; repeated integer programs up to 96 assets, checked against the enumeration.
+- **Tie analysis:** exhaustive enumeration at 12 assets; repeated integer programs on larger networks, checked against the enumeration.
+- **Tie rules:** use only the partial inventory, costs and budgets; the complete graph is used to score them.
 - **Cryptography:** real ML-KEM-768 and ML-DSA-65 calls through the `cryptography` package, timed locally.
 - **Readiness evidence:** signed votes, plus an analysis of what happens when the signers share a cause of failure.
 
@@ -65,8 +70,10 @@ python -m unittest discover -s tests
 
 | Command | What it produces | Saved results |
 | --- | --- | --- |
-| `python -m qpay.exact3 --out rerun_v3` | Tie ranges at 12 assets, omission and budget sweeps (about 2 minutes) | [results/v3/](results/v3/) |
-| `python -m qpay.scale --out rerun_scale` | Networks of 12 to 96 assets (about 3 minutes) | [results/v3/scale/](results/v3/scale/) |
+| `python -m qpay.confirm --assets 12` | Confirmatory results at 12 assets (writes to `results/v4/`) | [results/v4/](results/v4/) |
+| `python -m qpay.confirm --assets 48` | Confirmatory results at 48 assets | [results/v4/](results/v4/) |
+| `python -m qpay.exact3 --out rerun_v3` | Exploratory tie ranges at 12 assets, omission and budget sweeps (about 2 minutes) | [results/v3/](results/v3/) |
+| `python -m qpay.scale --out rerun_scale` | Exploratory joined networks of 12 to 96 assets (about 3 minutes) | [results/v3/scale/](results/v3/scale/) |
 | `python -m qpay.verify_results --results results` | Checks the single-wave study | [results/](results/) |
 | `python -m qpay.replay_v2` | Checks saved schedules, quorum, workload and queue results | [results/v2/](results/v2/) |
 
@@ -75,7 +82,7 @@ Fresh timings differ between machines. Fixed inputs and seeds reproduce the mode
 <details>
 <summary>Earlier single-value results (v1 and v2)</summary>
 
-Versions 0.1 and 0.2 reported one partial-planner value per setting: 48.21% against 55.57% (single wave, 55% budget) and 32.21% against 36.55% (three waves). Each reflects one choice among tied optima and can depend on the solver version. The files are kept as a record; use the ranges above instead.
+Versions 0.1 and 0.2 reported one partial-planner value per setting: 48.21% against 55.57% (single wave, 55% budget) and 32.21% against 36.55% (three waves). Each reflects one choice among tied optima and can depend on the solver version. The files are kept as a record; use the results above instead.
 
 </details>
 

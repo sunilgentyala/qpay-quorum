@@ -23,7 +23,7 @@ python -m qpay.verify_results --results smoke-results
 python -m qpay.figures --results smoke-results --assets smoke-assets
 ~~~
 
-Expected: 37 tests pass, 45 strategy rows, 11 expected gate outcomes and 9 independent MILP objectives.
+Expected: 39 tests pass, 45 strategy rows, 11 expected gate outcomes and 9 independent MILP objectives.
 
 ### Deterministic replay
 ~~~bash
@@ -83,3 +83,13 @@ python -m qpay.scale --out rerun_scale
 ```
 
 The first command enumerates every schedule of the 12-asset networks. The second covers 12 to 96 assets with integer programs. Compare the JSON output with `results/v3/`; only the recorded run time should differ.
+
+## v4: confirmatory run
+
+```bash
+python -m qpay.confirm --assets 12
+python -m qpay.confirm --assets 48
+python -m qpay.confirm --calibration results/v4_overhead_kem22.json --out results/v4/kem_bytes_22
+```
+
+The plan is in `docs/CONFIRMATORY_PLAN.md`. The commands overwrite `results/v4/`; pass `--out` to keep the saved files. Summaries should match exactly. The third command is the 22.08-byte key-establishment sensitivity, which changes no mean loss at three decimals.
