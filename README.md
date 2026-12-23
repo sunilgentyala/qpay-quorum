@@ -21,9 +21,22 @@ Lead Cybersecurity and AI Security Consultant, HCL America Inc. (HCLTech), Dalla
 QPay-Quorum links AI and cryptographic inventories, uses actual standardized ML-KEM-768 and ML-DSA-65 APIs, and compares constrained migration schedules. It is not a banking application or a certified security product. All graphs, payment-like records and agent observations are synthetic; agents are deterministic roles, not deployed LLMs.
 The dashed link in the diagram is conceptual: the v2 schedule receives simulated release times rather than outputs of the three-role quorum experiment.
 
-## Read first: tie sensitivity (v3)
+## Current results (v0.3.1)
 
-The partial-inventory planner often has several optima with the same objective that score differently on the complete graph. The single partial-planner values below (32.21% and the 4.34 point gap, and the 7.37 point single-wave gap) are one tie choice and depend on solver version. `python -m qpay.exact3` enumerates every schedule and reports the range. On 200 networks the visibility loss is 2.16 to 5.77 points against 1.27 points for planning without lookahead. See [results/v3/](results/v3/).
+The partial-inventory planner often has several optima with the same objective that score differently on the complete graph, so results are reported as tie ranges. The single partial-planner values further down (32.21%, the 4.34 point gap and the 7.37 point single-wave gap) come from one tie choice, depend on the solver version and are kept only as the v1 and v2 record.
+
+| Networks | Visibility loss (points) | Loss from planning one wave at a time |
+| --- | --- | --- |
+| 200 of 12 assets, enumerated | 2.16 to 5.77 | 1.27 |
+| 100 of 96 assets, integer programs | 1.21 to 4.19 | 0.12 |
+
+```bash
+python -m unittest discover -s tests          # 37 tests
+python -m qpay.exact3 --out rerun_v3          # 12 assets, about 2 minutes
+python -m qpay.scale --out rerun_scale        # 12 to 96 assets, about 3 minutes
+```
+
+Results are in [results/v3/](results/v3/) and [results/v3/scale/](results/v3/scale/). All data are synthetic.
 
 ## At a glance
 
@@ -35,7 +48,7 @@ The partial-inventory planner often has several optima with the same objective t
 | Two-role ML-DSA gate; 11 scripted outcomes | Three-role gate; 11 cases and 800,000 class-level vote trials |
 | 55.57% vs 48.21% exposure reduction at 55% budget | 36.55% vs 34.93% full myopic vs 32.21% partial lookahead |
 
-**31 unit/integration tests passed locally.** Full run, smoke and frozen-data replay logs are in [results/v2/](results/v2/). GitHub Actions configuration is included; remote OS jobs have not yet run.
+**The v2 release had 31 tests.** Full run, smoke and frozen-data replay logs are in [results/v2/](results/v2/). The GitHub Actions jobs for v0.3.0 passed on Windows, Linux and macOS.
 
 ## Results
 
