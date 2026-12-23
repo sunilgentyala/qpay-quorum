@@ -1,8 +1,9 @@
 # Changelog
 
-## 0.3.1
+## 0.3.1 (22 December 2026)
 
 - `qpay/scale.py`: tie ranges for networks of 24 to 96 assets by repeated integer programs, checked against exhaustive enumeration at 12 assets. Results in `results/v3/scale/`.
+- Rewrote the README, added tie-range figures and removed internal planning notes.
 
 ## 0.3.0 (22 December 2026)
 
@@ -10,7 +11,7 @@
 - Found that partial-inventory results depend on tie breaking and solver version; added 200-network, omission and budget sweeps.
 - Added a second-host (Windows) replication in `results/v3/host2_*`.
 
-## 0.2.0 — 21 December 2026
+## 0.2.0, 21 December 2026
 
 - Added three-wave, crossing-horizon model and complete/partial/myopic ablations.
 - Evaluated three-role signed evidence and an explicitly hypothetical shared-error model.

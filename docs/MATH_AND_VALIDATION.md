@@ -1,6 +1,6 @@
 # Mathematical verification
 
-The formal equations appear in manuscript sections 3–5.
+This page maps each equation or concept to its implementation and to the check that tests it.
 
 | Equation/concept | Implementation | Independent check |
 |---|---|---|
@@ -31,3 +31,8 @@ b bytes contributes 8b bits. At 100 Mb/s (=100 bit/µs), this gives 0.08b µs. S
 - For 3 roles, binomial tail B_k(u) = sum_{j=k..3} choose(3,j) u^j (1-u)^(3-j). With shared failure gamma, FAR = gamma+(1-gamma)B_k(q), TAR = (1-gamma)B_k(p). Conditional independence and hypothetical parameters are explicit. Monte Carlo frequencies satisfy six standard errors plus discrete tolerance.
 - Queue utilization rho=lambda E[S], seconds throughout. M/G/1 E[Wq]=lambda E[S^2]/(2(1-rho)) only for rho<1. Finite simulated p95 is not a stationary percentile when unstable.
 - Replay command verifies 108 schedules, 12 analytic/simulated configurations, 5,400 raw record observations, 72 queue outputs and summaries.
+
+## v3 verification
+
+- Enumeration lists every feasible nested three-wave schedule and matches the MILP optimum on the 36 reference networks.
+- For larger networks the optimal value is fixed within 1e-6, then further integer programs find the best and worst complete-graph outcome. On the reference networks this returns the same values as enumeration.

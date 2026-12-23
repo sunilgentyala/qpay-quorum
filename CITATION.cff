@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If using this research artifact, cite the author and identify the version used."
-title: "QPay-Quorum: evidence-gated post-quantum migration for agent-assisted payments"
+title: "QPay-Quorum: solver ties and hidden dependencies in post-quantum migration scheduling"
+repository-code: "https://github.com/sunilgentyala/qpay-quorum"
 type: software
 version: 0.3.1
 authors:

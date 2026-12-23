@@ -12,4 +12,4 @@ The focused narrative search combined terms in six clusters:
 - AIBOM, agentic BOM, SBOM correctness and attestation;
 - indirect prompt injection, multi-agent communications, assurance.
 
-Sources were chosen for relevance, credible publication venue or primary authority, and recent progress (prioritizing 2025–2026). Foundational works remain included. This is not a PRISMA systematic review, citation ranking or exhaustive novelty determination. The closest prior work is expressly discussed, and all catalogued sources are cited in the manuscript. Verify DOI metadata and article access in the author's own submission system before submission.
+Sources were chosen for relevance, credible publication venue or primary authority, and recent progress (prioritizing 2025 and 2026). Foundational works remain included. This is not a PRISMA systematic review, citation ranking or exhaustive novelty determination. The catalogue was compiled for the v2 draft. Check DOI metadata against the publisher before reusing an entry.

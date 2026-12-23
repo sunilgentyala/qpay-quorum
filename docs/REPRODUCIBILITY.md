@@ -2,7 +2,7 @@
 
 ## Hardware and environment
 
-The delivered CPU-native study needs no CUDA, GPU, quantum simulator or physical quantum hardware. An ordinary x86-64 or ARM64 system, Python 3.11+ and 8 GB RAM are a practical starting point. Reference runtime: Linux x86-64, Python 3.12.16. Windows/macOS directions are provided but not executed here. Use the README setup steps.
+The delivered CPU-native study needs no CUDA, GPU, quantum simulator or physical quantum hardware. An ordinary x86-64 or ARM64 system, Python 3.11+ and 8 GB RAM are a practical starting point. Reference runtime: Linux x86-64, Python 3.12.16. The tests also run on Windows, Linux and macOS in GitHub Actions, and a Windows replication is saved in `results/v3/host2_*`. Use the README setup steps.
 
 The Python library's bundled backend may differ from system OpenSSL. Confirm it and actual primitive support:
 
@@ -23,7 +23,7 @@ python -m qpay.verify_results --results smoke-results
 python -m qpay.figures --results smoke-results --assets smoke-assets
 ~~~
 
-Expected: 31 tests pass (including the v2 checks), 45 strategy rows, 11 expected gate outcomes and 9 independent MILP objectives.
+Expected: 37 tests pass, 45 strategy rows, 11 expected gate outcomes and 9 independent MILP objectives.
 
 ### Deterministic replay
 ~~~bash
@@ -56,50 +56,9 @@ Windows PowerShell:
 }
 ~~~
 
-Retain raw JSON, CSV, figures and environment. The full run records per-operation samples, median/P95, empirically measured byte lengths, overhead proxy, masks, scenario risk, means, bootstrap intervals, sensitivity and gate outcomes. New timings will change selection; do not update a manuscript number without regenerating all dependent results. For a stronger benchmark, use process replicates, protocol-level throughput tests and hardware-controlled workloads.
+Retain raw JSON, CSV, figures and environment. The full run records per-operation samples, median/P95, empirically measured byte lengths, overhead proxy, masks, scenario risk, means, bootstrap intervals, sensitivity and gate outcomes. New timings will change selection; do not update a reported number without regenerating all dependent results. For a stronger benchmark, use process replicates, protocol-level throughput tests and hardware-controlled workloads.
 
-## Optional GPU extension (not implemented or needed)
-A GPU is relevant only if adding a learned agent (LLM, fraud classifier or dependency discovery model), not for current cryptography and optimization.
-1. On an NVIDIA system, run nvidia-smi and record GPU memory, model and driver. Use the [official PyTorch selector](https://pytorch.org/get-started/locally/) for compatibility.
-2. Create a separate environment. Install the matching official PyTorch wheel. Verify: python -c "import torch; print(torch.__version__, torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU only')"
-3. Select an appropriately licensed model and sanitized synthetic data; record model revision/hash, tokenizer, license, dataset, inference configuration and device in extended AIBOM. No real payment data.
-4. Have the model emit strictly typed proposals only. Keep independent deterministic verification and pinned signatures outside model authority. Never let a model execute payments, mutate infrastructure or certify its own readiness.
-5. Pre-register evaluation, compare to deterministic baseline with independent truth labels, measure proposal accuracy, false admissions, abstention, provenance, inference latency and GPU peak memory. Test adversarial text as inert offline data.
-6. Archive raw outputs and report only actual results.
-
-This is future work, not a completed GPU experiment.
-
-## Manuscript
-Install a full TeX Live or MiKTeX distribution and run:
-
-~~~bash
-cd paper
-latexmk -pdf -interaction=nonstopmode -halt-on-error manuscript.tex
-~~~
-
-The manuscript uses standard 12-point article class; IOP permits common TeX variants. A Tectonic build was used in the supplied PDF.
-
-## Publish to GitHub
-Review authorship, permissions, disclosures and license, then:
-
-~~~bash
-git init
-git add .
-git status
-git commit -m "Add reproducible QPay-Quorum research artifact"
-git branch -M main
-~~~
-
-Create an empty repository in Sunil's own GitHub account, copy the HTTPS remote URL, then:
-
-~~~bash
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-~~~
-
-Review the Actions tab for all OS jobs, choose a license, publish a release and optionally archive for a DOI. No public repository or DOI was created.
-
-## v2 — preserve frozen results and regenerate in a new folder
+## v2: preserve frozen results and regenerate in a new folder
 
 ```bash
 python -m qpay.replay_v2
@@ -115,3 +74,12 @@ python -m qpay.figures_v2 --results local-v2 --assets local-v2-assets
 Smoke: 9 schedules, 120 actual timed records and 72 finite-horizon queues. Full: 108 schedules, 5,400 records, 72 queues and 12 threshold settings from 800,000 class-level trials. The staged planner deliberately uses frozen v1 overhead.json; a new local calibration can be passed with --calibration (from a fresh v1 run) and produces a new, separately identified experiment. Workflow time is measured anew; queue summaries reflect that benchmark and do not establish production capacity. Replay recalculates all summaries and checks each saved schedule. Never use the default output location if you intend to preserve the archive.
 
 The v2 catalogue is a targeted narrative search, not a systematic review. DOI links are provided where assigned; official source URLs are provided otherwise.
+
+## v3: tie analysis
+
+```bash
+python -m qpay.exact3 --out rerun_v3
+python -m qpay.scale --out rerun_scale
+```
+
+The first command enumerates every schedule of the 12-asset networks. The second covers 12 to 96 assets with integer programs. Compare the JSON output with `results/v3/`; only the recorded run time should differ.

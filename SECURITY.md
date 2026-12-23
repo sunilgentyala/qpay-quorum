@@ -6,7 +6,7 @@ The signature gate verifies two distinct, pinned ML-DSA-65 keys and a shared sna
 
 No custom cipher, KEM combiner, or payment protocol is provided. ML-KEM/ML-DSA are used through the cryptography package; this is not evidence of FIPS module validation. Do not deploy unreviewed post-quantum replacements to live systems.
 
-Report an issue privately through an appropriate repository disclosure channel once the author publishes the repository.
+Report a security issue privately to the author (see CITATION.cff) instead of opening a public issue.
 
 ## v2 scope
 
