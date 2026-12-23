@@ -52,8 +52,10 @@ def large(seed, family, overhead, assets=48, limit=120):
             bound = (coeff, value - TIE_TOL, np.inf) if sense > 0 else (coeff, -np.inf, value + TIE_TOL)
             return rows + [bound]
 
-        out = {"seed": seed, "full": reduction(full), "myopic_least_cost": reduction(myopic(m, overhead, limit)),
-               "myopic_spend": reduction(myopic(m, overhead, limit, spend=True)), "rules": {}}
+        order = np.random.default_rng(80000 + seed).random(m.n)
+        one_wave = lambda spend: reduction(myopic(m, overhead, limit, spend=spend, order=order))
+        out = {"seed": seed, "full": reduction(full), "myopic_least_cost": one_wave(False),
+               "myopic_spend": one_wave(True), "rules": {}}
         out["best_tie"], out["worst_tie"] = ends(tied)
         spend = narrowed(tied, cost, 1)
         for name, rows in (("least_cost", narrowed(tied, cost, -1)), ("spend", spend),

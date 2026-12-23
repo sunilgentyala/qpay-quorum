@@ -134,7 +134,7 @@ class Model:
         return self.chosen(self.solve({self.z: 1}, list(extra) + rows, limit))
 
 
-def myopic(model, overhead, limit=120, spend=False):
+def myopic(model, overhead, limit=120, spend=False, order=None):
     """One wave at a time: least worst-scenario exposure, then least (or most) cost."""
     ins, n = model.ins, model.n
     one = {**ins, "release": [0] * n, "budgets": [0]}
@@ -154,6 +154,11 @@ def myopic(model, overhead, limit=120, spend=False):
             coeff, const = step.exposure(s, False)
             rows.append((coeff, -np.inf, best - const + TIE_TOL))
         cheap = step.chosen(step.solve({step.x(0, i): (-a["cost"] if spend else a["cost"]) for i, a in enumerate(ins["assets"])}, rows, limit))
+        if order is not None:  # fixed weights pick one plan, so the solver cannot
+            price = {step.x(0, i): a["cost"] for i, a in enumerate(ins["assets"])}
+            value = sum(a["cost"] for a, on in zip(ins["assets"], cheap[0]) if on)
+            fixed = (price, value - TIE_TOL, np.inf) if spend else (price, -np.inf, value + TIE_TOL)
+            cheap = step.chosen(step.solve({step.x(0, i): float(order[i]) for i in range(n)}, rows + [fixed], limit))
         previous = cheap[0]
         plan.append(previous.copy())
     return np.array(plan)

@@ -104,7 +104,8 @@ def myopic_spend(ins, overhead):
 def proposition_stats(ins, overhead, ch, tied):
     """How often the sufficient condition explains a best/worst tie, and the bound."""
     red = true_reduction(ins, overhead, ch[tied])
-    a, b = ch[tied][int(np.argmax(red))], ch[tied][int(np.argmin(red))]
+    key = np.round(red, 6)  # equal outcomes: first in enumeration order, on every platform
+    a, b = ch[tied][int(np.argmax(key))], ch[tied][int(np.argmin(key))]
     if red.max() - red.min() <= 1e-6:
         return None
     n = len(ins["assets"])
