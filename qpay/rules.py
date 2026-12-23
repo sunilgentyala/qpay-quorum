@@ -81,6 +81,48 @@ def myopic_least_cost(ins, overhead):
     return float(100 * (base - (sum(r[m] for m in plan) / 3).max()) / base)
 
 
+def myopic_spend(ins, overhead):
+    """One-wave planner that breaks each wave's ties by the largest spend."""
+    x, c, r, within = tables(ins, overhead)
+    idx, release = np.arange(len(x)), np.array(ins["release"])
+    worst, frontier = r.max(axis=1), [(0,)]
+    for t, budget in enumerate(ins["budgets"]):
+        ok = within & ~np.any(x & (release > t), axis=1)
+        out = []
+        for seq in frontier:
+            prev = seq[-1]
+            s = idx[ok & ((idx & prev) == prev) & (c - c[prev] <= budget)]
+            s = s[worst[s] <= worst[s].min() + TOL]
+            out += [seq + (int(m),) for m in s[c[s] >= c[s].max()]]
+        frontier = out
+    plans = np.array(frontier)[:, 1:]
+    base = float(r[0].max())
+    red = 100 * (base - ((r[plans[:, 0]] + r[plans[:, 1]] + r[plans[:, 2]]) / 3).max(axis=1)) / base
+    return {"mean": float(red.mean()), "worst": float(red.min())}
+
+
+def proposition_stats(ins, overhead, ch, tied):
+    """How often the sufficient condition explains a best/worst tie, and the bound."""
+    red = true_reduction(ins, overhead, ch[tied])
+    a, b = ch[tied][int(np.argmax(red))], ch[tied][int(np.argmin(red))]
+    if red.max() - red.min() <= 1e-6:
+        return None
+    n = len(ins["assets"])
+    xa, xb = bits(a, n).astype(bool), bits(b, n).astype(bool)
+    holds = True
+    for t in range(3):
+        differ = set(np.flatnonzero(xa[t] != xb[t]).tolist())
+        for members, _ in bundles(ins, True):
+            if differ & set(members) and not any(k not in differ and not xa[t, k] for k in members):
+                holds = False
+    total = sum((w for t in range(3) for members, w in bundles(ins)
+                 if xa[t, members].all() != xb[t, members].all()), np.zeros(len(SCENARIOS)))
+    r = tables(ins, overhead)[2]
+    base = float(r[0].max())
+    bound = 100 * float(total.max()) / 3 / base
+    return {"holds": bool(holds), "gap": float(red.max() - red.min()), "bound": bound}
+
+
 def audit(ins, assets):
     """Record every true dependency of the listed assets."""
     chosen = set(int(a) for a in assets)
@@ -102,6 +144,8 @@ def analyse(ins, overhead, draws=20, seed=0):
     out["myopic_best"], out["myopic_worst"] = float(mr.max()), float(mr.min())
     out["myopic_least_cost"] = myopic_least_cost(ins, overhead)
 
+    out["myopic_spend"] = myopic_spend(ins, overhead)
+    out["proposition"] = proposition_stats(ins, overhead, ch, tied)
     member = bits(ch[tied], n)
     flips = np.flatnonzero((member.max(axis=0) != member.min(axis=0)).any(axis=0))
     hidden = sorted({i for f in ins["flows"] for i in set(f["assets"]) - set(f["static_assets"])})

@@ -6,17 +6,25 @@ and varies the chance of being missed by asset.
 import numpy as np
 
 FAMILIES = ("heavy_tail", "shared_root", "tiered")
+EXTRA = ("degree_hidden",)  # added after review; see docs/CONFIRMATORY_PLAN.md
 
 
 def network(family, seed, assets=12):
-    if family not in FAMILIES:
+    if family not in FAMILIES + EXTRA:
         raise ValueError("unknown family")
-    rng = np.random.default_rng([FAMILIES.index(family), assets, seed])
+    rng = np.random.default_rng([(FAMILIES + EXTRA).index(family), assets, seed])
     n, nflows = assets, 2 * assets // 3
     kinds = ["kem" if i % 2 == 0 else "sig" for i in range(n)]
     costs = rng.integers(1, 7, n)
     flows_members, miss = [], np.zeros(n)
-    if family == "heavy_tail":
+    if family == "degree_hidden":
+        p = 1.0 / np.arange(1, n + 1) ** 1.2
+        p = rng.permutation(p / p.sum())
+        for _ in range(nflows):
+            flows_members.append(sorted(int(i) for i in rng.choice(n, size=int(rng.integers(3, 7)), replace=False, p=p)))
+        degree = np.array([sum(i in m for m in flows_members) for i in range(n)])
+        miss = 0.05 + 0.55 * degree / degree.max()
+    elif family == "heavy_tail":
         # Popularity falls off as a power law; a third of assets are poorly recorded.
         p = 1.0 / np.arange(1, n + 1) ** 1.2
         p = rng.permutation(p / p.sum())
