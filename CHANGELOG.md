@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- `qpay/scale.py`: tie ranges for networks of 24 to 96 assets by repeated integer programs, checked against exhaustive enumeration at 12 assets. Results in `results/v3/scale/`.
+
 ## 0.3.0 (22 December 2026)
 
 - Added exhaustive three-wave planner and tie analysis (`qpay/exact3.py`) with 4 tests (35 total).

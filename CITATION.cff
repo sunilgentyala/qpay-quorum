@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If using this research artifact, cite the author and identify the version used."
 title: "QPay-Quorum: evidence-gated post-quantum migration for agent-assisted payments"
 type: software
-version: 0.3.0
+version: 0.3.1
 authors:
   - family-names: Gentyala
     given-names: Sunil
